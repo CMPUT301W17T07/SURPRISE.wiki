@@ -14,7 +14,6 @@
 |Related Artifacts|N/A|
 |Notes| |
 |Open Issues| |
-
 |Basic Flow |||
 | ---------------------|:---------------:|:---:|
 || User Intention | System Responsibility|
