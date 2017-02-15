@@ -1,6 +1,6 @@
 # useCaseTest
 | Use Case Name | CreateAccount |
-| ---------------------|:---------------:|
+| ----|:----:|
 | Participating Actors | User, system |
 | Goal | Create a new account (name,images, birthday,description for himself/herself ...)|
 | Trigger | When user open the app the first time |
@@ -12,10 +12,11 @@
 |Includes|N/A|
 |Extends|N/A|
 |Related Artifacts|N/A|
-|Notes| |
-|Open Issues| |
+|Notes||
+|Open Issues||
+
 |Basic Flow |||
-| ---------------------|:---------------:|:---:|
+| ----|:----:|:----:|
 || User Intention | System Responsibility|
 |||Determine if user has already created account on device|
 |||If no previous account on device, prompt user to create a new user name|
