@@ -11,13 +11,16 @@ Some other options:
 
 Added more UI screens:
 
-Main Screen: 
+Main Screen:
+ 
 [[images/1.1-Main View .png]]
 
 View a mood:
+
 [[images/2.1-View Mood.png]]
 
 Create a new mood:
+
 [[images/3.1-New Mood.png]]
 
 
