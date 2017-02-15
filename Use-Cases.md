@@ -14,14 +14,11 @@
 |Related Artifacts|N/A|
 |Notes| |
 |Open Issues| |
-|Basic Flow | User Intention | System Responsibility|
-
-
-Determine if user has already created account on device
-
-
-If no previous account on device, prompt user to create a new user name
-Submit creative username
+|Basic Flow ||
+| User Intention | System Responsibility|
+||Determine if user has already created account on device|
+||If no previous account on device, prompt user to create a new user name|
+|Submit creative username||
 
 
 
