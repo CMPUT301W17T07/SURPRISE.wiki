@@ -10,11 +10,11 @@ Some other options:
 [[images/4.1-Screen 4.png]]
 
 Added more UI screens:
-
+Main Screen: 
 [[images/1.1-Main View .png]]
-/* ###################################### */\n
+View a mood:
 [[images/2.1-View Mood.png]]
-/* ###################################### */\n
+Create a new mood:
 [[images/3.1-New Mood.png]]
 
 
