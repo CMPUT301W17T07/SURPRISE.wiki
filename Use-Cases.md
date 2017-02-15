@@ -4,7 +4,6 @@
 | Participating Actors | User, system |
 | Goal | Create a new account (name,images, birthday,description for himself/herself ...)|
 | Trigger | When user open the app the first time |
-
 |Precondition|No current user account made|
 |Postcondition|Get a new account|
 |Qualities|System responds in under 1s for create account|
