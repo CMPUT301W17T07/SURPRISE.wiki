@@ -3,7 +3,7 @@ left align | centered | right align
 *Italics* | `in a box` | **bold**
 Example | of how | to do
 
-# useCaseCreateAccount
+# CreateAccount
 | Use Case Name | CreateAccount |
 | :----:|:----:|
 | Participating Actors | User, system |
@@ -29,7 +29,7 @@ Example | of how | to do
 
 
 
-# useCaseCreateAccount
+# AddMood
 | Use Case Name | AddMood |
 | :----:|:----:|
 | Participating Actors | User |
