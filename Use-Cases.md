@@ -3,7 +3,7 @@ left align | centered | right align
 *Italics* | `in a box` | **bold**
 Example | of how | to do
 
-# useCaseTest
+# useCaseCreateAccount
 | Use Case Name | CreateAccount |
 | :----:|:----:|
 | Participating Actors | User, system |
