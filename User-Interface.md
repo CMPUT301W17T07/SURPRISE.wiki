@@ -4,7 +4,8 @@ NOTE: In process of resizing all images to 304x540 to make them occupy less real
 [New User](#new-user)  
 [Main Screen](#main-screen)   
 [View a mood](#view-a-mood)   
-[Create a new mood](#create-a-new-mood)   
+[Create a new mood](#create-a-new-mood)  
+[Tag a user](#tag-a-user)  
 [User Profile](#user-profile)   
 
 "Theme" of Moody Application User Interface:
@@ -30,6 +31,11 @@ The new user screen will be the screen that a user sees the first time they use 
 ## Create a new mood:
 
 [[images/3.1-New Mood.png]]
+
+## Tag a user:
+
+[[images/14.1-Tag User Screen-State 1.png]]      
+[[images/14.2-Tag User Screen-State 2.png]]
 
 ## User Profile:
 
@@ -57,7 +63,7 @@ Search/Filter Options Screen:
 
 Filter Screen:
 
-[[images/11.1-Filter Screen.png]]
+[[images/10.1-Filter Screen.png]]
 
 Search Screen:
 
@@ -70,6 +76,5 @@ Map Options Screen:
 Map Screen:
 
 [[images/12.1-Map Screen.png]]
-
 
 
