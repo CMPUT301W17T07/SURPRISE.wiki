@@ -38,7 +38,7 @@ The new user screen will be the screen that a user sees the first time they use 
 
 ## Edit mood:
 
-[[images/4.1-Edit Screen.png]]
+[[images/4.1-Edit Screen .png]]
 
 ## User Profile:
 
