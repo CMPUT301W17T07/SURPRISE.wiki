@@ -21,3 +21,6 @@
 |||If no previous account on device, prompt user to create a new user name|
 ||Submit creative username||
 |||If username already exists, prompt user to pick a new username, else create new account with given username|
+ws.Cell("a1").Value = "Merged Column(1) of Range (F2:G8)";
+ws.Cell("a1").Style.Alignment.WrapText = true;
+ws.Range("a1:b1").Column(1).Merge();
