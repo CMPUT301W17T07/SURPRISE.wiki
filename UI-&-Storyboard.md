@@ -1,12 +1,10 @@
-User Interface and Storyboard for the Moody application
+##User Interface and Storyboard for the Moody application
 
-[create an anchor](#anchors-in-markdown)
-
-"Theme" of Moody Application User Interface:
+###"Theme" of Moody Application User Interface:
 
 [[images/1.1-Screen 1.png]]
 
-New User  [create an anchor](#anchors-in-markdown) :
+New User:
 
 [[images/6.1-New User.png]]
 
