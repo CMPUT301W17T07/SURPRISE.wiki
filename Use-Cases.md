@@ -3,7 +3,6 @@ left align | centered | right align
 *Italics* | `in a box` | **bold**
 Example | of how | to do
 
-
 # useCaseTest
 | Use Case Name | CreateAccount |
 | :----:|:----:|
