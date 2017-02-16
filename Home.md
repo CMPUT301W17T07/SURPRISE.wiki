@@ -1,3 +1,3 @@
 Welcome to the SURPRISE wiki!
 
-testing an edit to the wiki - mike
+This is the wiki our team has constructed for the Moody application, as part of our project for CMPUT 301.
