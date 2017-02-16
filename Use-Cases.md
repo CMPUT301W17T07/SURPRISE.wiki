@@ -18,7 +18,7 @@ Example | of how | to do
 |Extends|N/A|
 |Related Artifacts|N/A|
 |Notes||
-|Open Issues||
+|Open Issues||:----:|:----:||
 
 |Basic Flow |User Intention|System Responsibility|
 | :----:|:----:|:----:|
