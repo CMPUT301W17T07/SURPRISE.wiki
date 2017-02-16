@@ -65,7 +65,7 @@ Map Options Screen:
 
 Map Screen:
 
-[[images/12.1-Set Up Map Screen.png]]
+[[images/12.1-Map Screen.png]]
 
 
 
