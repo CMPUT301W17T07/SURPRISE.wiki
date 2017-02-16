@@ -6,7 +6,7 @@ Scenario:
 2. The user will then click on the "create mood" button (the quill symbol on the toolbar at the bottom of the screen)
 3. The user will create and post his mood. (Detail what will be in the mood)
 4. The user will then navigate to his profile page and see the mood displayed there.
-5. The user will then click on the mood to expand it and view the entirety of its details.
+5. The user will then click on an older mood to expand it and view the entirety of its details.
 6. The user will then select the edit button on the expanded the view and edit the contents of the mood.
 7. The user will see the newly edited mood displayed on his profile, and will then notice the pending requests icon on his
 profile page.
