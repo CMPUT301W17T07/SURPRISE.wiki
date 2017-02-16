@@ -1,10 +1,15 @@
 #User Interface for the Moody application
 
+##### Table of Contents
+[New User](#New User)  
+[Emphasis](#emphasis)  
+<a name="New User"/>
+
 ###"Theme" of Moody Application User Interface:
 
 [[images/1.1-Screen 1.png]]
 
-New User:
+## New User:
 
 [[images/6.1-New User.png]]
 
@@ -57,7 +62,6 @@ Map Options Screen:
 [[images/12.1-Set Up Map Screen.png]]
 
 Map Screen:
-
 
 
 
