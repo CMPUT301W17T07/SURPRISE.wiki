@@ -1,5 +1,5 @@
 #User Interface for the Moody application
-
+NOTE: In process of resizing all images to 304x540 to make them occupy less real estate
 ##### Table of Contents
 [New User](#new-user)  
 [Main Screen](#main-screen)   
@@ -68,7 +68,6 @@ Map Options Screen:
 Map Screen:
 
 [[images/12.1-Map Screen.png]]
-
 
 
 
