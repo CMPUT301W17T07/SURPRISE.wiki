@@ -7,7 +7,7 @@
 
 "Theme" of Moody Application User Interface:
 
-![]([[images/1.1-Screen 1.png = 250x450]])
+[[images/1.1-Screen 1.png]]
 
 ***
 
@@ -66,7 +66,6 @@ Map Options Screen:
 Map Screen:
 
 [[images/12.1-Map Screen.png]]
-
 
 
 
