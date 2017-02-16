@@ -1,3 +1,9 @@
+Example | of how | to do
+--- | :---: | ---:
+*Italics* | `in a box` | **bold**
+left align | centered | right align
+
+
 # useCaseTest
 | Use Case Name | CreateAccount |
 | :----:|:----:|
@@ -21,8 +27,3 @@
 |||If no previous account on device, prompt user to create a new user name|
 ||Submit creative username||
 |||If username already exists, prompt user to pick a new username, else create new account with given username|
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
