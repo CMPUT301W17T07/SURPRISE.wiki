@@ -2,9 +2,8 @@
 
 ##### Table of Contents
 [New User](#new-user)  
-[Main Screen](#main)  
-<a name="newuser"/>
-<b name="main"/>
+[Main Screen](#main-screen)  
+
 
 
 "Theme" of Moody Application User Interface:
