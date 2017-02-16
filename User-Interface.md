@@ -6,7 +6,7 @@ NOTE: In process of resizing all images to 304x540 to make them occupy less real
 [View a mood](#view-a-mood)   
 [Create a new mood](#create-a-new-mood)  
 [Tag a user](#tag-a-user)  
-[Edit mood](#edit-mood) 
+[Edit mood](#edit-mood)    
 [User Profile](#user-profile)   
 [View user mood](#view-user-mood) 
 
