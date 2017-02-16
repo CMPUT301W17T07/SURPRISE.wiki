@@ -1,6 +1,6 @@
 #User Interface for the Moody application
 
-##"Theme" of Moody Application User Interface:
+###"Theme" of Moody Application User Interface:
 
 [[images/1.1-Screen 1.png]]
 
