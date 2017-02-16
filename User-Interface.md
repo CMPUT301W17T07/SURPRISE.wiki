@@ -34,8 +34,7 @@ The new user screen will be the screen that a user sees the first time they use 
 
 ## Tag a user:
 
-[[images/14.1-Tag User Screen-State 1.png]]      
-[[images/14.2-Tag User Screen-State 2.png]]
+[[images/14.1-Tag User Screen-State 1.png]]      [[images/14.2-Tag User Screen-State 2.png]]
 
 ## User Profile:
 
