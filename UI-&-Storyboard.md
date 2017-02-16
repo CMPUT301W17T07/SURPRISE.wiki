@@ -4,7 +4,7 @@ User Interface and Storyboard for the Moody application
 
 [[images/1.1-Screen 1.png]]
 
-New User:
+New User  [create an anchor](#anchors-in-markdown) :
 
 [[images/6.1-New User.png]]
 
@@ -57,7 +57,6 @@ Map Options Screen:
 [[images/12.1-Set Up Map Screen.png]]
 
 Map Screen:
-
 
 
 
