@@ -7,7 +7,7 @@
 
 "Theme" of Moody Application User Interface:
 
-![]([[images/1.1-Screen 1.png]] = 250x450)
+![](images/1.1-Screen 1.png = 250x450)
 
 ***
 
