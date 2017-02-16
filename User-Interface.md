@@ -2,18 +2,22 @@
 
 ##### Table of Contents
 [New User](#newuser)  
-[Emphasis](#emphasis)  
+[Main Screen](#main)  
 <a name="newuser"/>
+<b name="main"/>
+
 
 "Theme" of Moody Application User Interface:
 
 [[images/1.1-Screen 1.png]]
 
+***
+
 ## New User
 
 [[images/6.1-New User.png]]
 
-Main Screen:
+## Main Screen
  
 [[images/1.1-Main View .png]]
 
