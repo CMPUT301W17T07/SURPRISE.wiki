@@ -1,7 +1,7 @@
 #User Interface for the Moody application
 
 ##### Table of Contents
-[New User](#newuser)  
+[New User](#new-user)  
 [Main Screen](#main)  
 <a name="newuser"/>
 <b name="main"/>
