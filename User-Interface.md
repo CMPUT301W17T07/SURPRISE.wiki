@@ -17,6 +17,7 @@ NOTE: In process of resizing all images to 304x540 to make them occupy less real
 
 [[images/6.1-New User.png]] 
 
+The new user screen will be the screen that a user sees the first time they use the Moody application. The interface for this screen will allow the user to upload a profile picture of their choice that will be associated with their account on the application. If the user does not wish to upload their own photo a stock photo will be provided. This screen's interface also allows the user to create and enter their unique username for their Moody account. Once the user has entered the appropriate information, he or she can select to register their account.
 
 ## Main Screen
  
@@ -69,7 +70,6 @@ Map Options Screen:
 Map Screen:
 
 [[images/12.1-Map Screen.png]]
-
 
 
 
