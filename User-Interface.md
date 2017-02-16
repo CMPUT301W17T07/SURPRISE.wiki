@@ -1,15 +1,15 @@
 #User Interface for the Moody application
 
 ##### Table of Contents
-[New User](#new User)  
+[New User](#newuser)  
 [Emphasis](#emphasis)  
-<a name="New User"/>
+<a name="newuser"/>
 
 ###"Theme" of Moody Application User Interface:
 
 [[images/1.1-Screen 1.png]]
 
-<project URL#<new user>
+## New User
 
 [[images/6.1-New User.png]]
 
