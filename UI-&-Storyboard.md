@@ -1,5 +1,5 @@
 User Interface and Storyboard for the Moody application
-(#anchors-in-markdown)
+[#anchors-in-markdown]
 "Theme" of Moody Application User Interface:
 
 [[images/1.1-Screen 1.png]]
