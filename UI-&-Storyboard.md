@@ -30,7 +30,7 @@ Pending Requests Screen:
 
 Edit Profile:
 
-[[images/7.1-Edit Profile.png]]
+[[images/7.1-Edit profile.png]]
 
 Following Page:
 
