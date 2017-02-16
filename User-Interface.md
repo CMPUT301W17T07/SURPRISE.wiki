@@ -88,7 +88,7 @@ Map Screen:
 
 Storyboard screens:
 
-[[images/5.1Edit Screen 2.png]] 
+[[images/5.1-Edit Screen 2.png]] 
 
 [[images/6.1-edited.png]] 
 
