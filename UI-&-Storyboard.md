@@ -1,15 +1,12 @@
 User Interface and Storyboard for the Moody application
 
-General Screen Mock-Up:
+"Theme" off Moody Application User Interface:
 
 [[images/1.1-Screen 1.png]]
 
-Some other options:
+New User:
 
-[[images/3.1-Screen 3.png]]
-[[images/4.1-Screen 4.png]]
-
-Added more UI screens:
+[[images/6.1-New User.png]]
 
 Main Screen:
  
@@ -22,6 +19,55 @@ View a mood:
 Create a new mood:
 
 [[images/3.1-New Mood.png]]
+
+User Profile:
+
+[[images/2.1-Profile.png]]
+
+Pending Requests Screen:
+
+[[images/3.1-Pending Requests Screen.png]]
+
+Edit Profile:
+
+[[images/7.1-Edit Profile.png]]
+
+Following Page:
+
+[[images/8.1-Following Page.png]]
+
+Follower Page:
+
+[[images/9.1-Follower Screen.png]]
+
+Search/Filter Options Screen:
+
+[[images/10.1-Search-Filter Screen.png]]
+
+Filter Screen:
+
+[[images/11.1-Filter Screen.png]]
+
+Search Screen:
+
+[[images/14.1-Search Screen.png]]
+
+Map Options Screen:
+
+[[images/12.1-Set Up Map Screen.png]]
+
+Map Screen:
+
+
+
+
+
+
+
+
+
+
+
 
 
 
