@@ -1,7 +1,7 @@
-Example | of how | to do
+left align | centered | right align
 --- | :---: | ---:
 *Italics* | `in a box` | **bold**
-left align | centered | right align
+Example | of how | to do
 
 
 # useCaseTest
