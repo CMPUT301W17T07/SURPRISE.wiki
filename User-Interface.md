@@ -36,6 +36,10 @@ The new user screen will be the screen that a user sees the first time they use 
 
 [[images/14.1-Tag User Screen-State 1.png]]   [[images/14.2-Tag User Screen-State 2.png]]
 
+## Edit mood:
+
+[[images/4.1-Edit Screen.png]]
+
 ## User Profile:
 
 [[images/2.1-Profile.png]]
