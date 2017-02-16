@@ -4,6 +4,8 @@
 [New User](#new-user)  
 [Main Screen](#main-screen)  
 [View a mood](#view-a-mood)
+[Create a new mood](#create-a-new-mood)
+[User Profile](#user-profile)
 
 "Theme" of Moody Application User Interface:
 
@@ -27,7 +29,7 @@
 
 [[images/3.1-New Mood.png]]
 
-User Profile:
+## User Profile:
 
 [[images/2.1-Profile.png]]
 
