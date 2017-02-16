@@ -9,7 +9,7 @@
 
 [[images/1.1-Screen 1.png]]
 
-## New User:
+##New User:
 
 [[images/6.1-New User.png]]
 
