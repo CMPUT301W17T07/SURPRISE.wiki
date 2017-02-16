@@ -6,7 +6,9 @@ NOTE: In process of resizing all images to 304x540 to make them occupy less real
 [View a mood](#view-a-mood)   
 [Create a new mood](#create-a-new-mood)  
 [Tag a user](#tag-a-user)  
+[Edit mood](#edit-mood) 
 [User Profile](#user-profile)   
+[View user mood](#view-user-mood) 
 
 "Theme" of Moody Application User Interface:
 
@@ -44,6 +46,10 @@ The new user screen will be the screen that a user sees the first time they use 
 
 [[images/2.1-Profile.png]]
 
+## View user mood
+
+[[images/15.1-view user mood.png]]
+
 Pending Requests Screen:
 
 [[images/3.1-Pending Requests Screen.png]]
@@ -79,5 +85,4 @@ Map Options Screen:
 Map Screen:
 
 [[images/12.1-Map Screen.png]]
-
 
