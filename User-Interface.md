@@ -2,7 +2,7 @@
 
 ##### Table of Contents
 [New User](#new-user)  
-[Main Screen](#main-screen)  
+[Main Screen](#main-screen)
 [View a mood](#view-a-mood)
 [Create a new mood](#create-a-new-mood)
 [User Profile](#user-profile)
