@@ -3,8 +3,7 @@
 ##### Table of Contents
 [New User](#new-user)  
 [Main Screen](#main-screen)  
-
-
+[View a mood](#view-a-mood)
 
 "Theme" of Moody Application User Interface:
 
@@ -20,11 +19,11 @@
  
 [[images/1.1-Main View .png]]
 
-View a mood:
+## View a mood:
 
 [[images/2.1-View Mood.png]]
 
-Create a new mood:
+## Create a new mood:
 
 [[images/3.1-New Mood.png]]
 
@@ -62,11 +61,11 @@ Search Screen:
 
 Map Options Screen:
 
-[[images/12.1-Set Up Map Screen.png]]
+[[images/11.1-Set Up Map Screen.png]]
 
 Map Screen:
 
-
+[[images/12.1-Set Up Map Screen.png]]
 
 
 
