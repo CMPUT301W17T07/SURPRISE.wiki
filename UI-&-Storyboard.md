@@ -1,5 +1,5 @@
 User Interface and Storyboard for the Moody application
-
+#anchors-in-markdown
 "Theme" off Moody Application User Interface:
 
 [[images/1.1-Screen 1.png]]
@@ -57,7 +57,6 @@ Map Options Screen:
 [[images/12.1-Set Up Map Screen.png]]
 
 Map Screen:
-
 
 
 
