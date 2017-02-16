@@ -1,0 +1,15 @@
+Detailing a non-trivial scenario involving the utilization of the Moody application by a user.
+
+Scenario: 
+
+1. This scenario will involve the user GeorgeC first starting the Moody application on the homepage.
+2. The user will then click on the "create mood" button (the quill symbol on the toolbar at the bottom of the screen)
+3. The user will create and post his mood. (Detail what will be in the mood)
+4. The user will then navigate to his profile page and see the mood displayed there.
+5. The user will then click on the mood to expand it and view the entirety of its details.
+6. The user will then select the edit button on the expanded the view and edit the contents of the mood.
+7. The user will see the newly edited mood displayed on his profile, and will then notice the pending requests icon on his
+profile page.
+8. The user will click on this button and then accept a follow request from another Moody user.
+9. The user will then return to the profile page and see that his follower count has increased.
+
