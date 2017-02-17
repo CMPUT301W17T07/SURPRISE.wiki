@@ -14,6 +14,7 @@ Detailing a non-trivial scenario involving the utilization of the Moody applicat
 * [Step 8](#step-9)
 * [Step 8](#step-9)
 
+* [Storyboard Flow Chart](#storyboard-flow-chart)
 
 
 ## Step 1
@@ -61,3 +62,9 @@ The user will click on this button and then accept a follow request from another
 The user will then return to the profile page and see that his follower count has increased.
 
 [[images/2.3-Profile-State 3.png]]
+
+
+
+##Storyboard Flow Chart
+
+[[images/main dia.png]]
