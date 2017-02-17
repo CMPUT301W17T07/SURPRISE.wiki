@@ -39,4 +39,4 @@ profile page.
 
 9. The user will then return to the profile page and see that his follower count has increased.
 
-[[images/2.3-Profile-State 3]]
+[[images/2.3-Profile-State 3.png]]
