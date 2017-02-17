@@ -29,6 +29,8 @@ The user will then click on the "create mood" button (the quill symbol on the to
 ## Step 3
 The user will create and post his mood. (Detail what will be in the mood)
 
+[[images/2 - New Mood 2.png]]
+
 ## Step 4
 The user will then navigate to his profile page and see the mood displayed there.
 
