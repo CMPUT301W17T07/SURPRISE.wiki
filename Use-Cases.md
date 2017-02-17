@@ -434,16 +434,16 @@
 -----------------------------------------------------------------------
 
 #17. Edit Profile
-|Use Case Name         |Change Profile Picture|
+|Use Case Name         |Edit Profile|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
-|Goal                  |Change the Profile Picture for himself/herself|
-|Trigger               |When user click their image|
-|Precondition          |Have a profile picture but user want to change|
-|Postcondition         |Change the picture|
-|Qualities             |Take 1s to change picture and update to database|
-|Constraints           |Update a satisfy format|
-|Exceptions            |Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format|				
+|Goal                  |User changes profile information (username and profile picture)|
+|Trigger               |When user edits their profile|
+|Precondition          |User has an account|
+|Postcondition         |Account information is changed (picture or/and username)|
+|Qualities             |Take 1s to change profile and update to database|
+|Constraints           |Updates satisfy photo size constraints and username is uinque|
+|Exceptions            |Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format (photo size/username)|				
 |Includes              |   CreateAccount      |
 |Extends               |Create account|
 |Related Artifacts     |         |
@@ -452,8 +452,7 @@
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |User want to change picture|                     |
-|          |              |System show an view let user change picture |
-|          |User choose picture |                     |
-|          |              |System update picture to database|
-|          |User change the picture|                     |
+|          |User wants to edit profile|                     |
+|          |              |System shows user an edit profile screen|
+|          |User chooses new profile picture or/and username |                     |
+|          |              |System updates profile|
