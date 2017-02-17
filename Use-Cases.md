@@ -4,15 +4,13 @@ left align | centered | right align
 Example | of how | to do
 
 # Use Cases
-|Use Case|
-| :----:|
-[1. CreateAccount](#1-createaccount)|
-[2. AddMood](#2-addmood)|
-[3. EditMood](#3-editmood)|
-[4. DeleteMood](#4-deletemood)|
-[5. ViewMoodDetails](#5-viewmooddetails)|
-[6. View Mood History](#6-view-mood-history)|
-[7. Filter Mood History](#7-filter-mood-history)|
+* [1. CreateAccount](#1-createaccount)
+* [2. AddMood](#2-addmood)
+* [3. EditMood](#3-editmood)
+* [4. DeleteMood](#4-deletemood)
+* [5. ViewMoodDetails](#5-viewmooddetails)
+* [6. View Mood History](#6-view-mood-history)
+* [7. Filter Mood History](#7-filter-mood-history)
 
 
 -----------------------------------------------------------------------
