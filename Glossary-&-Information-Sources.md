@@ -4,18 +4,17 @@
 * **System**: A working combination of hardware, software, and data communications devices[1].   
 * **Username**: A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account[1].
 * **Follower**: A person who follows or subscribes to another's posts on a social-media website[1].   
-* **Followee**: A person who is being tracked on a social media website or application.  
+* **Followee**: A person who is being tracked on a social media website or application[2].  
 * **Offline**: Operating independently of, or disconnected from, an associated computer[1].
 
 
 **Glossary Sources:** 
 * [1]Dictionary.com
+* [2]https://en.oxforddictionaries.com/
 
 **References:**  
 
-Our app is modeled after the well known social media app Twitter in terms of look and functionality.  
-Some of the direct competitors are the other apps that allow you to save and track moods of specific   
-people that you follow.
+Our app is modeled after the well known social media app Twitter in terms of look and functionality. Some of the direct competitors are the other apps that allow you to save and track moods of specific people that you follow.
 
 
 **License:**  
