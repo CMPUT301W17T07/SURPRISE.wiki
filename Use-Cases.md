@@ -6,7 +6,7 @@ Example | of how | to do
 # Use Cases
 |Use Case|
 | :----:|
-[CreateAccount](#createaccount)|
+[1. CreateAccount](#1-createaccount)|
 [2. AddMood](#2-addmood)|
 [3. EditMood](#3-editmood)|
 [4. DeleteMood](#4-deletemood)|
@@ -45,7 +45,7 @@ Example | of how | to do
 -----------------------------------------------------------------------
 
 
-#2.# AddMood
+#2. AddMood
 | Use Case Name | AddMood |
 | :----:|:----:|
 | Participating Actors | User |
