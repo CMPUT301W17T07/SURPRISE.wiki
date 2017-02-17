@@ -26,7 +26,7 @@
 #1. CreateAccount
 | Use Case Name | CreateAccount |
 | :----:|:----:|
-| Participating Actors | User, system |
+| Participating Actors | User|
 | Goal | Create a new account (name,images, birthday,description for himself/herself ...)|
 | Trigger | When user open the app the first time |
 |Precondition|No current user account made|
