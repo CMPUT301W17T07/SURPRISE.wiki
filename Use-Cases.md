@@ -1,8 +1,3 @@
-left align | centered | right align
---- | :---: | ---:
-*Italics* | `in a box` | **bold**
-Example | of how | to do
-
 # Use Cases
 * [1. CreateAccount](#1-createaccount)
 * [2. AddMood](#2-addmood)
