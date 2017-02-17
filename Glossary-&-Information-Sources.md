@@ -28,8 +28,11 @@
 
 **References:**  
 
-Our app is modeled after the well known social media app Twitter in terms of look and functionality. Some of the direct competitors are the other apps that allow you to save and track moods of specific people that you follow.
+Our app is modeled after the well known social media app Twitter in terms of basic look and functionality. Some of the primary competitors to our application are other social media applications. Specifically, applications such as Instagram and Twitter offer potential users similar opportunities for short-form communication on mobile devices. Additionally, some of the other direct competitors to the Moody application are the other apps being developed by our classmates that also allow you to save and track moods of specific people that you follow.
 
+
+* https://twitter.com/
+* https://www.instagram.com/
 
 **License:**  
 
