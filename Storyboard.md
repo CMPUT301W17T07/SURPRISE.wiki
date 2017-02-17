@@ -13,6 +13,8 @@ Scenario:
 [[images/3.1-New Mood.png]]
 
 3. The user will create and post his mood. (Detail what will be in the mood)
+
+
 4. The user will then navigate to his profile page and see the mood displayed there.
 
 [[images/2.1-Profile.png]]
