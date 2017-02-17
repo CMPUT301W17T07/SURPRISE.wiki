@@ -59,7 +59,7 @@ The tag a user screen is displayed when the user attempts to tag people who are 
 
 [[images/2.1-Profile-State 1.png]]
 
-The user profile screen is displayed when the user clicks the profile icon on the toolbar on the bottom of the page. The profile screen displays the user's mood history and his profile picture. The mood history can be scrolled through just like the mood list on the user's home page. The profile screen displays the user's follower and following counts. The profile screen also notifies the user of any pending follow requests from other users. Additionally the profile screen provides the user the option of editing his profile info by clicking on the red pencil icon on the top-right corner of the screen.
+The user profile screen is displayed when the user clicks the profile icon on the toolbar on the bottom of the page. The profile screen displays the user's mood history and his profile picture. The mood history can be scrolled through just like the mood list on the user's home page. The profile screen displays the user's follower and following counts. The profile screen also notifies the user of any pending follow requests from other users. Additionally the profile screen provides the user the option of editing his profile info by clicking on the red pencil icon on the top-right corner of the screen. Finally, the user profile screen also displays a "graph" icon (right below the edit button in the top right hand corner) that allows the user to visit their "mood graph".
 
 ## View user mood
 
@@ -130,3 +130,4 @@ The map screen displays results that were configured in the map options screen. 
 
 [[images/19.1-moodGraph.png]]
 
+The mood graph is our "wow feature" for the Moody application. The mood graph screen displays a graph generated based on a user's "mood scores" from the past week. It indicates whether a user has been "feeling good" or "feeling bad" in the past week. 
