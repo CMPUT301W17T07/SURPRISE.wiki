@@ -110,8 +110,85 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
+# ViewMoodDetails
+|Use Case Name         |View Mood Details|
+|:--------------------:|:-------:|
+|Participating Actors  |         |
+|Goal                  |         |
+|Trigger               |         |
+|Precondition          |         |
+|Postcondition         |         |
+|Qualities             |         |
+|Constraints           |         |
+|Exceptions            |         |				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
 
-# Edit Mood
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
+# MoodName
+|Use Case Name         |         |
+|:--------------------:|:-------:|
+|Participating Actors  |         |
+|Goal                  |         |
+|Trigger               |         |
+|Precondition          |         |
+|Postcondition         |         |
+|Qualities             |         |
+|Constraints           |         |
+|Exceptions            |         |				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
+# MoodName
+|Use Case Name         |         |
+|:--------------------:|:-------:|
+|Participating Actors  |         |
+|Goal                  |         |
+|Trigger               |         |
+|Precondition          |         |
+|Postcondition         |         |
+|Qualities             |         |
+|Constraints           |         |
+|Exceptions            |         |				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
+# MoodName
 |Use Case Name         |         |
 |:--------------------:|:-------:|
 |Participating Actors  |         |
