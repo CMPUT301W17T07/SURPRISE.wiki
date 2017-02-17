@@ -10,11 +10,12 @@ NOTE: In process of resizing all images to 304x540 to make them occupy less real
 [User Profile](#user-profile)   
 [View user mood](#view-user-mood) 
 
+***
+
 "Theme" of Moody Application User Interface:
 
 [[images/1.1-Screen 1.png]]
 
-***
 
 ## New User
 
@@ -31,6 +32,8 @@ This is the home page for the Moody application. It is displayed when a returnin
 ## View a mood:
 
 [[images/2.1-View Mood.png]]
+
+The view mood screen is generated when 
 
 ## Create a new mood:
 
