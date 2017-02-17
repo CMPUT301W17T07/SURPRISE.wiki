@@ -27,7 +27,7 @@ Example | of how | to do
 -----------------------------------------------------------------------
 
 
-#1.# CreateAccount
+#1. # CreateAccount
 | Use Case Name | CreateAccount |
 | :----:|:----:|
 | Participating Actors | User, system |
