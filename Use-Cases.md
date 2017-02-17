@@ -104,7 +104,7 @@ Example | of how | to do
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|      User want to remove a mood, click on remove button    |              |                     |
+|         |       User want to remove a mood, click on remove button        |                     |
 |          |              |Check the event of click remove button|
 |          |              |System remove this mood, update the mood history list and also update the database|
 
@@ -132,6 +132,58 @@ Example | of how | to do
 |          |  Chooses what mood details to display            |                     |
 |          |              |   Displays all details for the given mood                  |
 |          |              |                     |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
+# View Mood History
+|Use Case Name         |    View Mood History     |
+|:--------------------:|:-------:|
+|Participating Actors  |  User       |
+|Goal                  | Display all mood history        |
+|Trigger               | User click on profile button        |
+|Precondition          | User want to view the mood history        |
+|Postcondition         | Display a list of history mood        |
+|Qualities             | System responds in under 1s for list user's mood history        |
+|Constraints           | Connect to internet        |
+|Exceptions            | Can’t connect to internet <br/> 1.system displays an error (can’t connect internet)<br/> 2.asking user to check internet        |				
+|Includes              | Create a new account        |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          | User want to view their mood history, click on profile button             |                     |
+|          |              | Check the event of click on profile button                    |
+|          |              | System get the list of mood history and display on screen                    |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
+# Filter Mood History
+|Use Case Name         | Filter Mood History        |
+|:--------------------:|:-------:|
+|Participating Actors  | User        |
+|Goal                  | Filter either the user's mood history or the user’s following list’s moods and display them on the screen        |
+|Trigger               | Click on Filter button        |
+|Precondition          | User want to Filter and view their mood history        |
+|Postcondition         | Display a filtering mood history        |
+|Qualities             | System responds in under 1s for list a filtering user's mood history        |
+|Constraints           | Filter mood history by requirement (date, mood, last week etc.)       |
+|Exceptions            | Can’t connect to internet <br/> 1.system displays an error (can’t connect internet)<br/> 2.asking user to check internet        |				
+|Includes              | View mood history        |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          | User want to view their filtering mood history, click on filter button             |                     |
+|          |              | Check the event of click on filter button                    |
+|          |              | System get the list of mood history after filter and display on screen                   |
 |          |              |                     |
 
 -----------------------------------------------------------------------
