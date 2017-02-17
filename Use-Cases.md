@@ -12,11 +12,10 @@
 * [11. Add Location To Existing Mood](#11-add-location-to-existing-mood)
 * [12. View Your Moods Map](#view-your-moods-map)
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
-* [14. View Everyone's Mood Map](#14-view-everyones-mood-map)
-* [15. Update Offline Changes](#15-view-everyones-mood-map)
-* [16. Search For Users](#16-search-for-users)
-* [17. Show Nearby Users](#17-show-nearby-users)
-* [18. Change Profile Picture](#18-change-profile-picture)
+* [14. Update Offline Changes](#15-view-everyones-mood-map)
+* [15. Search For Users](#16-search-for-users)
+* [16. Show Nearby Users](#17-show-nearby-users)
+* [17. Change Profile Picture](#18-change-profile-picture)
 
 
 
@@ -132,12 +131,12 @@
 |:--------------------:|:-------:|
 |Participating Actors  |User         |
 |Goal                  | Displays details of a selected mood        |
-|Trigger               |   Click on wanted mood      |
-|Precondition          |  Mood display must be present and have at least one mood in it       |
+|Trigger               |   Click on desired mood      |
+|Precondition          |  Mood is visible to the user       |
 |Postcondition         |    Displays selected moods details     |
 |Qualities             |   System responds in under one seconds for display mood details      |
-|Constraints           |  Must have a mood       |
-|Exceptions            |   Can’t connect to internet <br/> 1.system displays an error (can’t connect internet)<br/> 2.asking user to check internet      |				
+|Constraints           |  Moods must exist       |
+|Exceptions            |   Cannot view mood details <br/> 1. system displays an error    |				
 |Includes              |     CreateAccount    |
 |Extends               |         |
 |Related Artifacts     |         |
@@ -155,10 +154,10 @@
 |Use Case Name         |    View Mood History     |
 |:--------------------:|:-------:|
 |Participating Actors  |  User       |
-|Goal                  | Display all mood history        |
-|Trigger               | User click on profile button        |
-|Precondition          | User want to view the mood history        |
-|Postcondition         | Display a list of history mood        |
+|Goal                  | Display user's mood history        |
+|Trigger               | User wants to check his or her mood history       |
+|Precondition          | User wants to view the mood history        |
+|Postcondition         | Display a list of the user's mood history        |
 |Qualities             | System responds in under 1s for list user's mood history        |
 |Constraints           | Connect to internet        |
 |Exceptions            | Can’t connect to internet <br/> 1.system displays an error (can’t connect internet)<br/> 2.asking user to check internet        |				
@@ -170,9 +169,10 @@
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          | User want to view their mood history, click on profile button             |                     |
-|          |              | Check the event of click on profile button                    |
+|          | User want to view their mood history            |                     |
+|          |              | Checks the event                     |
 |          |              | System get the list of mood history and display on screen                    |
+
 
 -----------------------------------------------------------------------
 
@@ -181,11 +181,11 @@
 |:--------------------:|:-------:|
 |Participating Actors  | User        |
 |Goal                  | Filter either the user's mood history or the user’s following list’s moods and display them on the screen        |
-|Trigger               | Click on Filter button        |
-|Precondition          | User want to Filter and view their mood history        |
-|Postcondition         | Display a filtering mood history        |
+|Trigger               | User wants to filter moods        |
+|Precondition          | User has a mood history        |
+|Postcondition         | Display a filtered mood history        |
 |Qualities             | System responds in under 1s for list a filtering user's mood history        |
-|Constraints           | Filter mood history by requirement (date, mood, last week etc.)       |
+|Constraints           | 1. Filter mood history based on requirements (date, mood, time etc.) <br/> 2. Device is connected to the internet      |
 |Exceptions            | Can’t connect to internet <br/> 1.system displays an error (can’t connect internet)<br/> 2.asking user to check internet        |				
 |Includes              | View mood history, CreateAccount        |
 |Extends               |         |
@@ -195,9 +195,9 @@
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          | User want to view their filtering mood history, click on filter button             |                     |
-|          |              | Check the event of click on filter button                    |
-|          |              | System get the list of mood history after filter and display on screen|
+|          | User want to view their filtered mood history             |                     |
+|          |              | Checks the event              |
+|          |              | System get the list of mood history after filtering and displays on screen|
 
 -----------------------------------------------------------------------
 
@@ -205,12 +205,12 @@
 |Use Case Name         | Send A Follow Request        |
 |:--------------------:|:-------:|
 |Participating Actors  | User        |
-|Goal                  | Sends a request to another user to allow following of moods        |
-|Trigger               | Search for user or go through follower lists and request a follow        |
+|Goal                  | Sends a request to another user to allow following of their moods        |
+|Trigger               | User searches for another user and sends request         |
 |Precondition          | User has an account/ User wants to follow somebody        |
-|Postcondition         | Requested user is prompted to either accept or decline follow request and displays “pending request” for pending followee        |
+|Postcondition         | Requested user is prompted to either accept or decline follow request and a “pending request” notification is provided to them        |
 |Qualities             | System responds in under 1s for send a follow request        |
-|Constraints           | Username should exist in database <br/> Search user by username or people nearby        |
+|Constraints           | Username should exist in database <br/> User does not already follow the desired user        |
 |Exceptions            | Requested user can not already be followed        |				
 |Includes              | CreateAccount        |
 |Extends               | N/A        |
@@ -220,10 +220,10 @@
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          | Search for wanted user by username             |                     |
-|          |              | Display available users with given pattern                    |
+|          | Search for desired user by username             |                     |
+|          |              | Display available users with given username                    |
 |          | Choose wanted followee             |                     |
-|          |              | Send request to chosen followee and display “pending”                    |
+|          |              | Send request to chosen followee and display “pending request”                    |
 
 -----------------------------------------------------------------------
 
@@ -232,12 +232,12 @@
 |:--------------------:|:-------:|
 |Participating Actors  | User        |
 |Goal                  | Accept a request from another user        |
-|Trigger               | Click on accept button        |
-|Precondition          | Have an account and other people can see this account        |
-|Postcondition         | Accept this request        |
+|Trigger               | Accept request       |
+|Precondition          | Another user sends the user a request       |
+|Postcondition         | User accepts the request and gains a follower        |
 |Qualities             | System responds in under 1s for accepting a request        |
-|Constraints           | 1.Connect to internet <br/> 2.can not send more than one required at same time         |
-|Exceptions            | Sent too many request <br/> Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet        |				
+|Constraints           | 1.Connected to internet <br/> 2. Cannot send more than one request at a time  <br/> 3. User attempting to follow the user cannot already follow them        |
+|Exceptions            | Too many requests were sent <br/> Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet        |				
 |Includes              |    CreateAccount     |
 |Extends               |         |
 |Related Artifacts     |         |
@@ -258,11 +258,11 @@
 |:--------------------:|:-------:|
 |Participating Actors  |User|
 |Goal                  |User want to view their followee’s moods|
-|Trigger               |Open the app or click on home button|
-|Precondition          |User have an account and have followees|
-|Postcondition         |View a list of moods form followee|
-|Qualities             |System responds in under 1s for list the followee’s mood|
-|Constraints           |1.Connect to internet|
+|Trigger               |Open the app or view homepage|
+|Precondition          |User has an account and has followees|
+|Postcondition         |View a list of moods from followees|
+|Qualities             |System responds in under 1s for list of the followee’s mood|
+|Constraints           |1.Connected to internet|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet|				
 |Includes              | CreateAccount, send a follow request|
 |Extends               |         |
@@ -272,13 +272,13 @@
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |User want to view their followee’s mood, open the app or click on home button|                     |
-|          |              |System Check the event of click on home button or user just open the app|
+|          |User want to view their followee’s mood, open the app visit homepage|                     |
+|          |              |System checks the event of or user opens the app|
 |          |              |Display user’s followee’s mood on home page|
 
 -----------------------------------------------------------------------
 
-#11. Add Location To Existing Mood
+#11. Add Location To Existing Mood !!!!!!!!!!!!
 |Use Case Name         |Add Location To Existing Mood|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -304,16 +304,16 @@
 
 -----------------------------------------------------------------------
 
-#12. View Your Moods Map
+#12. View User's Moods Map
 |Use Case Name         |View Your Moods Map|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
-|Goal                  |Show all user’s mood in a map|
-|Trigger               |Click on map button|
-|Precondition          |Have an account / user wants to view their moods map|
-|Postcondition         |Show user’s mood in a map|
+|Goal                  |Show user’s moods on a map|
+|Trigger               |Users wants to display location based moods on map|
+|Precondition          |User has location-based moods to display|
+|Postcondition         |Show user’s moods on a map|
 |Qualities             |System responds in under 1s for add location to an existing mood|
-|Constraints           |Have GPS signal / can connect to internet|
+|Constraints           |User's device allows him or her to access their location / can connect to internet <br/> Displayed moods must have an embedded location|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/>   2.asking user to check internet <br/> <br/> Can’t get current location <br/>  1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
 |Includes              |   CreateAccount      |
 |Extends               |         |
@@ -323,9 +323,9 @@
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |User want to view their own moods map and click on map button|                     |
-|          |              |System Check the event of click on edit button|
-|          |User choose to view himself|                     |
+|          |User want to view their own moods map|                     |
+|          |              |System Check the event|
+|          |User's chooses specific types of moods to display|                     |
 |          |              |System display user’s mood map|
 
 -----------------------------------------------------------------------
@@ -335,11 +335,11 @@
 |:--------------------:|:-------:|
 |Participating Actors  |User|
 |Goal                  |Display user’s Followee’s moods map|
-|Trigger               |Click on map button|
-|Precondition          |User has an account / User wants to view their followee’s moods map|
+|Trigger               |User wants to display followee's moods map|
+|Precondition          |User has followees and followees have location-based moods|
 |Postcondition         |Display followee’s moods map on screen|
 |Qualities             |System responds under one second for display followee’s moods map|
-|Constraints           |Have GPS signal / can connect to internet|
+|Constraints           |User's device allows him or her to access their location/ can connect to internet <br/> User has a list of people that he or she follows <br/> Followees moods are location-based|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
 |Includes              |    CreateAccount     |
 |Extends               |         |
@@ -349,40 +349,14 @@
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |User want to view their followee’s moods map and click on map button|                     |
-|          |              |System Check the event of click on map button|
-|          |User choose to view their followee’s moods map|                     |
-|          |              |System display followee’s moods map|
+|          |User want to view their followee’s moods map |                     |
+|          |              |System Check the event |
+|          |User chooses to view their followee’s moods map|                     |
+|          |              |System displays followee’s moods map|
 
 -----------------------------------------------------------------------
 
-#14. View Everyone's Mood Map
-|Use Case Name         |View Everyone's Mood Map|
-|:--------------------:|:-------:|
-|Participating Actors  |User|
-|Goal                  |Display everyone’s mood on map|
-|Trigger               |User click on map button|
-|Precondition          |User has an account / User want to view everyone’s mood map|
-|Postcondition         |Display everyone’s mood map|
-|Qualities             |System responds under one second for display everyone’s mood map|
-|Constraints           |Only displays moods within a 5km radius of current location|
-|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
-|Includes              |     CreateAccount    |
-|Extends               |         |
-|Related Artifacts     |         |
-|Notes                 |         |
-|Open Issues           |         |
-
-|Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
-|          |User want to view everyone’s moods map within 5km and click on map button|                     |
-|          |              |System Check the event of click on map button|
-|          |User chooses view everyone|                     |
-|          |              |System display everyone’s mood map|
-
------------------------------------------------------------------------
-
-#15. Update Offline Changes
+#14. Update Offline Changes
 |Use Case Name         |Update Offline Changes|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -409,7 +383,7 @@
 
 -----------------------------------------------------------------------
 
-#16. Search For Users
+#15. Search For Users
 |Use Case Name         |Search For Users|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -434,7 +408,7 @@
 
 -----------------------------------------------------------------------
 
-#17. Show Nearby Users
+#16. Show Nearby Users
 |Use Case Name         |Show Nearby Users|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -459,7 +433,7 @@
 
 -----------------------------------------------------------------------
 
-#18. Change Profile Picture
+#17. Change Profile Picture
 |Use Case Name         |Change Profile Picture|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
