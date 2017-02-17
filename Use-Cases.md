@@ -10,7 +10,7 @@
 * [9. Accept A Follow Request](#9-accept-a-follow-request)
 * [10. View Followee’s Moods](#10-view-followees-moods)
 * [11. Mood graph](#11-Mood-graph)
-* [12. View Your Moods Map](#view-your-moods-map)
+* [12. View User's Moods Map](#view-user's-moods-map)
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
 * [14. Update Offline Changes](#14-view-everyones-mood-map)
 * [15. Search For Users](#15-search-for-users)
@@ -278,7 +278,7 @@
 
 -----------------------------------------------------------------------
 
-#11. Mood graph !!!!!!!!!!!!
+#11. Mood graph
 |Use Case Name         |Mood graph|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
