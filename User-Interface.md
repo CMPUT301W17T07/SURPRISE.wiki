@@ -1,14 +1,15 @@
 #User Interface for the Moody application
 NOTE: In process of resizing all images to 304x540 to make them occupy less real estate
 ##### Table of Contents
-[New User](#new-user)  
-[Home page](#home-page)   
-[View a mood](#view-a-mood)   
-[Create a new mood](#create-a-new-mood)  
-[Tag a user](#tag-a-user)  
-[Edit mood](#edit-mood)    
-[User Profile](#user-profile)   
-[View user mood](#view-user-mood) 
+* [New User](#new-user)  
+* [Home page](#home-page)   
+* [View a mood](#view-a-mood)   
+* [Create a new mood](#create-a-new-mood)  
+* [Tag a user](#tag-a-user)  
+* [Edit mood](#edit-mood)    
+* [User Profile](#user-profile)   
+* [View user mood](#view-user-mood) 
+
 
 ***
 
@@ -43,7 +44,7 @@ The create a new mood screen is generated when the user clicks on the "new mood"
 
 ## Tag a user:
 
-[[images/14.1-Tag User Screen-State 1.png]]   [[images/14.2-Tag User Screen-State 2.png]]
+[[images/14.1-Tag User Screen-State 1.png]]     [[images/14.2-Tag User Screen-State 2.png]]
 
 The tag a user screen is displayed when the user attempts to tag people who are part of their "social situation" by clicking the tag icon (on the new mood or edit mood screen). Project part 2 states that the application is required to allow the user to indicate whether they are alone, with someone else, or in a group. The Moody application accomplishes this by allowing the user to search for the user who they wish to tag, and then click on them to add them to their "social situation". The user can add more people to his "social situation" by repeating these steps.
 
@@ -51,9 +52,13 @@ The tag a user screen is displayed when the user attempts to tag people who are 
 
 [[images/2.1-Profile.png]]
 
+The user profile screen is displayed when the user clicks the profile icon on the toolbar on the bottom of the page. The profile screen displays the user's mood history and his profile picture. The mood history can be scrolled through just like the mood list on the user's home page. The profile screen displays the user's follower and following counts. The profile screen also notifies the user of any pending follow requests from other users. Additionally the profile screen provides the user the option of editing his profile info by clicking on the red pencil icon on the top-right corner of the screen.
+
 ## View user mood
 
 [[images/15.1-view user mood.png]]
+
+The view user mood screen is displayed when the user clicks on one of his or her own's mood. This screen shows an enlarged mood with its specific accompanying details, and is very similar to viewing another user's mood. The only notable differences are that the user is provided with the option to edit or delete the enlarged mood with the edit and delete icons located under the date.
 
 ## Edit mood:
 
