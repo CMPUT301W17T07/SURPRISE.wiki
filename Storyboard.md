@@ -34,7 +34,7 @@ The user will create and post his mood. The user's mood will contain a happy "fe
 ## Step 4
 The user will then navigate to his profile page and see the mood displayed there.
 
-[[images/2.1-Profile.png]]
+[[images/2.1-Profile-State 1.png]]
 
 ## Step 5
 The user will then click on an older mood to expand it and view the entirety of its details.
