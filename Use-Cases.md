@@ -360,12 +360,12 @@
 |Use Case Name         |Update Offline Changes|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
-|Goal                  |To make sure user can change their mood offline|
-|Trigger               |When use offline  |
-|Precondition          |Current offline status with changes/additions made|
-|Postcondition         |Puts all changes/additions online|
+|Goal                  |To make sure a user can add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.|
+|Trigger               |When user is offline and wants to modify their moods  |
+|Precondition          |User currently has offline status with changes/additions made|
+|Postcondition         |Synchronizes all modifications with server|
 |Qualities             |When use connect internet, mood change will update immediately|
-|Constraints           |User can save offline data in phone(enough space )|
+|Constraints           |User can save offline data in phone (sufficient space is available)|
 |Exceptions            |System do not have enough space for saving file <br/> 1.system show a message to remind people that need more space for saving offline data|				
 |Includes              |       CreateAccount  |
 |Extends               |         |
@@ -388,10 +388,10 @@
 |:--------------------:|:-------:|
 |Participating Actors  |User|
 |Goal                  |Search for a specific user by username|
-|Trigger               |When use want to search a user|
-|Precondition          |User already exist in our database|
-|Postcondition         |Find the specific user with name |
-|Qualities             |System take 1s to find the person by name |
+|Trigger               |When user wants to search another user|
+|Precondition          |User already exist in the database|
+|Postcondition         |Finds the specific user with the searched characters  |
+|Qualities             |System take 1s to find the person or people with the searched characters |
 |Constraints           |The user should exist in our database <br/> The device should connect to internet |
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> Can’t use taken usernames (user do not exist in  database) <br/> 1.System displays an error <br/> 2.system ask user to input another user name|				
 |Includes              |  CreateAccount       |
