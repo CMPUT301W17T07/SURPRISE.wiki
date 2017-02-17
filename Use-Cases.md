@@ -6,7 +6,10 @@ Example | of how | to do
 # Use Cases
 | No. | Use Case Name |
 | :----:|:----:|
-|  | |
+| 01| |
+| 02| |
+| 03| |
+| 04| |
 |  | |
 |  | |
 |  | |
