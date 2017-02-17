@@ -1,5 +1,5 @@
 **Glossary for Moody app:**
-* **User**: A person who uses a compute[1].   
+* **User**: A person who uses a computer[1].   
 * **Mood**: A state or quality of feeling at a particular time[1].
 * **Mood History**: A list of previous Moods that the user and those they follow have expressed. May be sorted or filtered in various ways.    
 * **System**: A working combination of hardware, software, and data communications devices[1].   
