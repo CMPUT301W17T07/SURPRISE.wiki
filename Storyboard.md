@@ -11,8 +11,8 @@ Detailing a non-trivial scenario involving the utilization of the Moody applicat
 * [Step 5](#step-5)
 * [Step 6](#step-6)
 * [Step 7](#step-7)
-* [Step 8](#step-9)
-* [Step 8](#step-9)
+* [Step 8](#step-8)
+* [Step 9](#step-9)
 
 * [Storyboard Flow Chart](#storyboard-flow-chart)
 
