@@ -188,43 +188,43 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# MoodName
-|Use Case Name         |         |
+# Send A Follow Request
+|Use Case Name         | Send A Follow Request        |
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
-|Exceptions            |         |				
-|Includes              |         |
-|Extends               |         |
+|Participating Actors  | User        |
+|Goal                  | Sends a request to another user to allow following of moods        |
+|Trigger               | Search for user or go through follower lists and request a follow        |
+|Precondition          | User has an account/ User wants to follow somebody        |
+|Postcondition         | Requested user is prompted to either accept or decline follow request and displays “pending request” for pending followee        |
+|Qualities             | System responds in under 1s for send a follow request        |
+|Constraints           | Username should exist in database <br/> Search user by username or people nearby        |
+|Exceptions            | Requested user can not already be followed        |				
+|Includes              | N/A        |
+|Extends               | N/A        |
 |Related Artifacts     |         |
 |Notes                 |         |
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
+|          | Search for wanted user by username             |                     |
+|          |              | Display available users with given pattern                    |
+|          | Choose wanted followee             |                     |
+|          |              | Send request to chosen followee and display “pending”                    |
 
 -----------------------------------------------------------------------
 
-# MoodName
-|Use Case Name         |         |
+# Accept A Follow Request
+|Use Case Name         | Accept A Follow Request        |
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
-|Exceptions            |         |				
+|Participating Actors  | User        |
+|Goal                  | Accept a request from another user        |
+|Trigger               | Click on accept button        |
+|Precondition          | Have an account and other people can see this account        |
+|Postcondition         | Accept this request        |
+|Qualities             | System responds in under 1s for accepting a request        |
+|Constraints           | 1.Connect to internet <br/> 2.can not send more than one required at same time         |
+|Exceptions            | Sent too many request <br/> Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet        |				
 |Includes              |         |
 |Extends               |         |
 |Related Artifacts     |         |
@@ -233,10 +233,10 @@ Example | of how | to do
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
+|          | Get a request message             |                     |
+|          |              |  Display request message                   |
+|          | Click one accept or refuse             |                     |
+|          |              | Add current user to other’s following list or refuse request                    |
 
 -----------------------------------------------------------------------
 
