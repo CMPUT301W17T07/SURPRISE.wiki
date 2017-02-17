@@ -1,23 +1,26 @@
-Glossary for Moody app
+**Glossary for Moody app:**
   
-User: a person who uses a computer  
-http://www.dictionary.com/browse/user  
+* **User**: A person who uses a compute[1].   
+* **Mood**: A state or quality of feeling at a particular time[1].   
+* **System**: A working combination of hardware, software, and data communications devices[1].   
+* **Username**: A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account[1].
+* **Follower**: A person who follows or subscribes to another's posts on a social-media website[1].   
+* **Followee**: A person who is being tracked on a social media website or application.  
+* **Offline**: Operating independently of, or disconnected from, an associated computer[1].
 
-Mood: a state or quality of feeling at a particular time  
-http://www.dictionary.com/browse/mood?s=t  
 
-System: a working combination of hardware, software, and data communications devices  
-http://www.dictionary.com/browse/system?&o=100074&s=t  
+**Glossary Sources:** 
+* [1]Dictionary.com
 
-Username: a unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account.
 
-Follower: a person who follows or subscribes to another's posts on a social-media website
+**License:**  
 
-Followee: a person who is being tracked on a social media website or application
+Copyright (c) 2017 CMPUT301W17T07
 
-Offline: operating independently of, or disconnected from, an associated computer.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
-NOTE:  
-not sure if we need the link for each definition that we have defined  
-need to look into this  
-also not sure what kind of links are needed for information sources
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
