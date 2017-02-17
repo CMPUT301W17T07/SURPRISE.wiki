@@ -130,8 +130,4 @@ The map options screen allows the user to filter moods similarly to the filter i
 
 The map screen displays results that were configured in the map options screen. It displays moods posted by users in the Moody application over a map of the user's current location.
 
-Storyboard screens
 
-[[images/5.1-Edit Screen 2.png]] 
-
-[[images/6.1-edited.png]] 
