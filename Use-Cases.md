@@ -4,30 +4,21 @@ left align | centered | right align
 Example | of how | to do
 
 # Use Cases
-| No. | Use Case Name |
-| :----:|:----:|
-| 01|[CreateAccount](#createaccount)|
-| 02|[2. AddMood](#2-addmood)|
-| 03|[3. EditMood](#3-editmood)|
-| 04|[4. DeleteMood](#4-deletemood)|
-| 05|[5. ViewMoodDetails](#5-viewmooddetails)|
-| 06|[6. View Mood History](#6-view-mood-history)|
-| 07|[7. Filter Mood History](#7-filter-mood-history)|
-| 08| |
-| 09| |
-| 10| |
-| 11| |
-| 12| |
-| 13| |
-| 14| |
-| 15| |
-| 16| |
-| 17| |
+|Use Case|
+| :----:|
+[CreateAccount](#createaccount)|
+[2. AddMood](#2-addmood)|
+[3. EditMood](#3-editmood)|
+[4. DeleteMood](#4-deletemood)|
+[5. ViewMoodDetails](#5-viewmooddetails)|
+[6. View Mood History](#6-view-mood-history)|
+[7. Filter Mood History](#7-filter-mood-history)|
+
 
 -----------------------------------------------------------------------
 
 
-#1. # CreateAccount
+#1. CreateAccount
 | Use Case Name | CreateAccount |
 | :----:|:----:|
 | Participating Actors | User, system |
