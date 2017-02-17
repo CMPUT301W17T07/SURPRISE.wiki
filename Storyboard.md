@@ -29,11 +29,11 @@ Scenario:
 7. The user will see the newly edited mood displayed on his profile, and will then notice the pending requests icon on his
 profile page.
 
-[[2.2-Profile-State 2.png]]
+[[images/2.2-Profile-State 2.png]]
 
 8. The user will click on this button and then accept a follow request from another Moody user.
 
-[[3.1-Pending Requests Screen.png]]   [[3.2-Pending Requests Screen-State 2.png]]
+[[images/3.1-Pending Requests Screen.png]]   [[images/3.2-Pending Requests Screen-State 2.png]]
 
 9. The user will then return to the profile page and see that his follower count has increased.
 
