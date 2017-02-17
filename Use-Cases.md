@@ -7,14 +7,22 @@ Example | of how | to do
 | No. | Use Case Name |
 | :----:|:----:|
 | 01|[1. CreateAccount](#1-createaccount)|
-| 02| |
-| 03| |
-| 04| |
-| 05| |
-| 06| |
-| 07| |
+| 02|[2. AddMood](#2-addmood)|
+| 03|[3. EditMood](#3-editmood)|
+| 04|[4. DeleteMood](#4-deletemood)|
+| 05|[5. ViewMoodDetails](#5-viewmooddetails)|
+| 06|[6. View Mood History](#6-view-mood-history)|
+| 07|[7. Filter Mood History](#7-filter-mood-history)|
 | 08| |
 | 09| |
+| 10| |
+| 11| |
+| 12| |
+| 13| |
+| 14| |
+| 15| |
+| 16| |
+| 17| |
 
 -----------------------------------------------------------------------
 
@@ -46,7 +54,7 @@ Example | of how | to do
 -----------------------------------------------------------------------
 
 
-# AddMood
+#2. AddMood
 | Use Case Name | AddMood |
 | :----:|:----:|
 | Participating Actors | User |
@@ -72,7 +80,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# EditMood
+#3. EditMood
 | Use Case Name | EditMood |
 | :----:|:----:|
 | Participating Actors | User |
@@ -98,7 +106,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# DeleteMood
+#4. DeleteMood
 |Use Case Name         |  DeleteMood       |
 |:--------------------:|:-------:|
 |Participating Actors  |       User  |
@@ -123,7 +131,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# ViewMoodDetails
+#5. ViewMoodDetails
 |Use Case Name         |View Mood Details|
 |:--------------------:|:-------:|
 |Participating Actors  |User         |
@@ -147,7 +155,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# View Mood History
+#6. View Mood History
 |Use Case Name         |    View Mood History     |
 |:--------------------:|:-------:|
 |Participating Actors  |  User       |
@@ -172,7 +180,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# Filter Mood History
+#7. Filter Mood History
 |Use Case Name         | Filter Mood History        |
 |:--------------------:|:-------:|
 |Participating Actors  | User        |
@@ -197,7 +205,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# Send A Follow Request
+#8. Send A Follow Request
 |Use Case Name         | Send A Follow Request        |
 |:--------------------:|:-------:|
 |Participating Actors  | User        |
@@ -223,7 +231,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# Accept A Follow Request
+#9. Accept A Follow Request
 |Use Case Name         | Accept A Follow Request        |
 |:--------------------:|:-------:|
 |Participating Actors  | User        |
@@ -249,7 +257,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# View Followee’s Moods
+#10. View Followee’s Moods
 |Use Case Name         |View Followee’s Moods|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -274,7 +282,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# Add Location To Existing Mood
+#11. Add Location To Existing Mood
 |Use Case Name         |Add Location To Existing Mood|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -300,7 +308,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# View Your Moods Map
+#12. View Your Moods Map
 |Use Case Name         |View Your Moods Map|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -326,7 +334,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# View Followee’s Moods Map
+#13. View Followee’s Moods Map
 |Use Case Name         |View Followee’s Moods Map|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -352,7 +360,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# View Everyone's Mood Map
+#14. View Everyone's Mood Map
 |Use Case Name         |View Everyone's Mood Map|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -378,7 +386,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# Update Offline Changes
+#15. Update Offline Changes
 |Use Case Name         |Update Offline Changes|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -405,7 +413,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# Search For Users
+#16. Search For Users
 |Use Case Name         |Search For Users|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -430,7 +438,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# Show Nearby Users
+#17. Show Nearby Users
 |Use Case Name         |Show Nearby Users|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
@@ -455,7 +463,7 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# Change Profile Picture
+#18. Change Profile Picture
 |Use Case Name         |Change Profile Picture|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
