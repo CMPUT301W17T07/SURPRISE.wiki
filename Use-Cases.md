@@ -3,6 +3,9 @@ left align | centered | right align
 *Italics* | `in a box` | **bold**
 Example | of how | to do
 
+-----------------------------------------------------------------------
+
+
 # CreateAccount
 | Use Case Name | CreateAccount |
 | :----:|:----:|
@@ -27,6 +30,7 @@ Example | of how | to do
 ||Submit creative username||
 |||If username already exists, prompt user to pick a new username, else create new account with given username|
 
+-----------------------------------------------------------------------
 
 
 # AddMood
@@ -53,12 +57,10 @@ Example | of how | to do
 ||Write the information about the new mood (massage, location,specific image to represent mood...)||
 |||Update to user mood list and database|
 
-
-
-
+-----------------------------------------------------------------------
 
 # EditMood
-| Use Case Name | Edit Mood |
+| Use Case Name | EditMood |
 | :----:|:----:|
 | Participating Actors | User |
 | Goal | User want to change a old mood|
@@ -83,16 +85,16 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# Edit Mood
-|Use Case Name         |         |
+# DeleteMood
+|Use Case Name         |  DeleteMood       |
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
+|Participating Actors  |       User  |
+|Goal                  |    Remove a selected mood     |
+|Trigger               |User click on remove button|
+|Precondition          |There is a selected mood|
+|Postcondition         |      Remove this selected mood/ update mood history list   |
+|Qualities             |System responds in under 1s for remove this mood|
+|Constraints           |Update database after remove|
 |Exceptions            |         |				
 |Includes              |         |
 |Extends               |         |
@@ -102,11 +104,11 @@ Example | of how | to do
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
+|      User want to remove a mood, click on remove button    |              |                     |
+|          |              |Check the event of click remove button|
+|          |              |System remove this mood, update the mood history list and also update the database|
 
+-----------------------------------------------------------------------
 
 
 # Edit Mood
