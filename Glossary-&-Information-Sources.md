@@ -8,7 +8,7 @@
 * **Followee**: A person who is being tracked on a social media website or application[2].  
 * **Offline**: Operating independently of, or disconnected from, an associated computer[1].
 * **Trigger**: Anything, as an act or event, that serves as a stimulus and initiates or precipitates a reaction or series of reactions[1].   
-*  **Emoji**: A small digital picture or pictorial symbol that represents a thing, feeling, concept, etc.[1].  
+*  **Emoji**: A small digital picture or pictorial symbol that represents a thing, feeling, concept, etc[1].    
 *  **Map**: A graphical depiction of the locations of the posted Moods.
 
 **Glossary Sources:** 
