@@ -27,7 +27,7 @@ The user will then click on the "create mood" button (the quill symbol on the to
 [[images/3.1-New Mood.png]]
 
 ## Step 3
-The user will create and post his mood. (Detail what will be in the mood)
+The user will create and post his mood. The user's mood will contain a happy "feeling" and a textual description.
 
 [[images/2 - New Mood 2.png]]
 
