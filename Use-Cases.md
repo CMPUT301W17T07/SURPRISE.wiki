@@ -52,3 +52,32 @@ Example | of how | to do
 |||Check the event of click button|
 ||Write the information about the new mood (massage, location,specific image to represent mood...)||
 |||Update to user mood list and database|
+
+
+
+
+
+# Edit Mood
+| Use Case Name | Edit Mood |
+| :----:|:----:|
+| Participating Actors | User |
+| Goal | User want to change a old mood|
+| Trigger | Click edit button |
+|Precondition|There is an old mood|
+|Postcondition|Update the new information|
+|Qualities|System responds in under 1s for update new information|
+|Constraints|Update the change for an exist mood to the database|
+|Exceptions|Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format|				
+|Includes|Create account |
+|Extends|Add Mood|
+|Related Artifacts|N/A|
+|Notes||
+|Open Issues||
+
+|Basic Flow |User Intention|System Responsibility|
+| :----:|:----:|:----:|
+||User want to change an old mood||
+|||System check the event of click edit button|
+||User edit the old mood||
+|||System update the new information for this mood|
+
