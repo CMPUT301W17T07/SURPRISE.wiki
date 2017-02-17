@@ -1,12 +1,15 @@
 **Glossary for Moody app:**
 * **User**: A person who uses a compute[1].   
-* **Mood**: A state or quality of feeling at a particular time[1].   
+* **Mood**: A state or quality of feeling at a particular time[1].
+* **Mood History**: A list of previous Moods that the user and those they follow have expressed. May be sorted or filtered in various ways.    
 * **System**: A working combination of hardware, software, and data communications devices[1].   
 * **Username**: A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account[1].
 * **Follower**: A person who follows or subscribes to another's posts on a social-media website[1].   
 * **Followee**: A person who is being tracked on a social media website or application[2].  
 * **Offline**: Operating independently of, or disconnected from, an associated computer[1].
-
+* **Trigger**: Anything, as an act or event, that serves as a stimulus and initiates or precipitates a reaction or series of reactions[1].   
+*  **Emoji**: A small digital picture or pictorial symbol that represents a thing, feeling, concept, etc.[1].  
+*  **Map**: A graphical depiction of the locations of the posted Moods.
 
 **Glossary Sources:** 
 * [1]Dictionary.com
