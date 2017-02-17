@@ -12,10 +12,10 @@
 * [11. Add Location To Existing Mood](#11-add-location-to-existing-mood)
 * [12. View Your Moods Map](#view-your-moods-map)
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
-* [14. Update Offline Changes](#15-view-everyones-mood-map)
-* [15. Search For Users](#16-search-for-users)
-* [16. Show Nearby Users](#17-show-nearby-users)
-* [17. Change Profile Picture](#18-change-profile-picture)
+* [14. Update Offline Changes](#14-view-everyones-mood-map)
+* [15. Search For Users](#15-search-for-users)
+* [16. Show Nearby Users](#16-show-nearby-users)
+* [17. Edit Profile](#17-edit-profile)
 
 
 
@@ -433,7 +433,7 @@
 
 -----------------------------------------------------------------------
 
-#17. Change Profile Picture
+#17. Edit Profile
 |Use Case Name         |Change Profile Picture|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
