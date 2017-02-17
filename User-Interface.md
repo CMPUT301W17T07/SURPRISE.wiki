@@ -1,5 +1,6 @@
 #User Interface for the Moody application
-NOTE: In process of resizing all images to 304x540 to make them occupy less real estate
+TO-DO: Edit Mood image is missing date
+re-read descriptions
 ##### Table of Contents
 * [New User](#new-user)  
 * [Home page](#home-page)   
