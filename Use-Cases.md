@@ -9,7 +9,7 @@
 * [8. Send A Follow Request](#8-send-a-follow-request)
 * [9. Accept A Follow Request](#9-accept-a-follow-request)
 * [10. View Followee’s Moods](#10-view-followees-moods)
-* [11. Mood graph](#11-Mood-graph)
+* [11. Mood Graph](#11-Mood-Graph)
 * [12. View User's Moods Map](#view-user's-moods-map)
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
 * [14. Update Offline Changes](#14-view-everyones-mood-map)
@@ -278,8 +278,8 @@
 
 -----------------------------------------------------------------------
 
-#11. Mood graph
-|Use Case Name         |Mood graph|
+#11. Mood Graph
+|Use Case Name         |Mood Graph|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
 |Goal                  |Show user’s weekly moods on a graph (line chart)|
@@ -304,7 +304,7 @@
 -----------------------------------------------------------------------
 
 #12. View User's Moods Map
-|Use Case Name         |View Your Moods Map|
+|Use Case Name         |View User's Moods Map|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
 |Goal                  |Show user’s moods on a map|
