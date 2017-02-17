@@ -110,17 +110,25 @@ The search/filter options screen is accessed when the user clicks the search/fil
 
 [[images/10.1-Filter Screen.png]]
 
+The filter screen allows the user to filter results in their mood history or in their homepage's mood list. It provides filter options based on feeling or recency. Filter values can be set to not specified for either category as well. Once the user sets up his or her filter settings, he or she can click the "filter results" button, and they will be transported to either the homepage or their profile screen, which will now be displaying the filtered results. The user can navigate back to this screen, and clear any filter settings they may have on whenever they like by clicking the "clear filters" button.
+
 ## Search Screen
 
 [[images/14.1-Search Screen.png]]
+
+The search screen allows the user to search for other Moody application users. From here the user can see if they are already following the user they searched for, or they can send them a request if they are not.
 
 ## Map Options Screen
 
 [[images/11.1-Set Up Map Screen.png]]
 
+The map options screen allows the user to filter moods similarly to the filter interface screen, but it restricts the moods that can be filtered to ones that have a location attached. It also additionally allows users to toggle whether or not usernames will be displayed on the map. Once the user has configured his or her settings, he or she can press the "map results" button to generate a map of filtered moods.
+
 ## Map Screen
 
 [[images/12.1-Map Screen.png]]
+
+The map screen displays results that were configured in the map options screen. It displays moods posted by users in the Moody application over a map of the user's current location.
 
 Storyboard screens
 
