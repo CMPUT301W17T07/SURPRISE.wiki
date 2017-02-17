@@ -81,6 +81,32 @@ Example | of how | to do
 ||User edit the old mood||
 |||System update the new information for this mood|
 
+-----------------------------------------------------------------------
+
+# Edit Mood
+|Use Case Name         |         |
+|:--------------------:|:-------:|
+|Participating Actors  |         |
+|Goal                  |         |
+|Trigger               |         |
+|Precondition          |         |
+|Postcondition         |         |
+|Qualities             |         |
+|Constraints           |         |
+|Exceptions            |         |				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+
 
 
 # Edit Mood
