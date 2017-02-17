@@ -1,5 +1,5 @@
 TO-DO: Create screen for the posted mood  
-fix numbering
+make it look less shitty 
 
 Detailing a non-trivial scenario involving the utilization of the Moody application by a user.
 
