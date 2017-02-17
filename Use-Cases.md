@@ -240,18 +240,20 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# MoodName
-|Use Case Name         |         |
+# View Followee’s Moods
+|Use Case Name         |View Followee’s Moods|
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
-|Exceptions            |         |				
-|Includes              |         |
+|Participating Actors  |User|
+|Goal                  |User want to view their followee’s moods|
+|Trigger               |Open the app or click on home button|
+|Precondition          |User have an account and have followees|
+|Postcondition         |View a list of moods form followee|
+|Qualities             |System responds in under 1s for list the followee’s mood|
+|Constraints           |1.Connect to internet|
+|Exceptions            |Can’t connect to internet  
+1.system displays an error (can’t connect internet) 
+2.asking user to check internet|				
+|Includes              |Create an account, send a follow request|
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -259,9 +261,9 @@ Example | of how | to do
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
+|          |User want to view their followee’s mood, open the app or click on home button|                     |
+|          |              |System Check the event of click on home button or user just open the app|
+|          |              |Display user’s followee’s mood on home page|
 |          |              |                     |
 
 -----------------------------------------------------------------------
