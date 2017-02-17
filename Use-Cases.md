@@ -70,8 +70,8 @@
 |Basic Flow |User Intention|System Responsibility|
 | :----:|:----:|:----:|
 ||User want to add a now mood||
-|||Check the event of click button|
-||Write the information about the new mood (massage, location,specific image to represent mood...)||
+|||Check that the user submits the mood|
+||Write the information about the new mood (message, location,specific image to represent mood...)||
 |||Update to user mood list and database|
 
 -----------------------------------------------------------------------
@@ -81,11 +81,11 @@
 | :----:|:----:|
 | Participating Actors | User |
 | Goal | User want to change a old mood|
-| Trigger | Click edit button |
+| Trigger | User wants to edit a mood |
 |Precondition|There is an old mood|
 |Postcondition|Update the new information|
 |Qualities|System responds in under 1s for update new information|
-|Constraints|Update the change for an exist mood to the database|
+|Constraints|Update the changes to an existing mood in the database|
 |Exceptions|Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format|				
 |Includes|Create account |
 |Extends|Add Mood|
