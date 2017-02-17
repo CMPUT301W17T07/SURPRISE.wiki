@@ -1,6 +1,5 @@
 TO-DO: Create screen for the posted mood  
 fix numbering
-add table of contents
 
 Detailing a non-trivial scenario involving the utilization of the Moody application by a user.
 
@@ -54,7 +53,8 @@ profile page.
 ## Step 8
 The user will click on this button and then accept a follow request from another Moody user.
 
-a) [[images/3.1-Pending Requests Screen.png]]  b) [[images/3.2-Pending Requests Screen-State 2.png]]
+a)                                          b)
+[[images/3.1-Pending Requests Screen.png]]     [[images/3.2-Pending Requests Screen-State 2.png]]
 
 ## Step 9
 The user will then return to the profile page and see that his follower count has increased.
