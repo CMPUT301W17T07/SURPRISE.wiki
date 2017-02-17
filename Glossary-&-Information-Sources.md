@@ -1,14 +1,17 @@
 **Glossary for Moody app:**
 * **User**: A person who uses a computer[1].   
-* **Mood**: A state or quality of feeling at a particular time[1].
+* **Mood**: A state or quality of feeling at a particular time[1]. The Moody application defines a mood as an item a user can post. A mood must contain a feeling and a date, and it also can optionally contain a photo, a message, a location, or a "social situation".
 * **Mood History**: A list of previous Moods that the user and those they follow have expressed. May be sorted or filtered in various ways.    
+* **Social Situation**: A social situation is an option a user has of modifying on a specific mood. A social situation allows them to "tag" other users who they are experiencing their mood event with. 
+* **Tag**: 
 * **System**: A working combination of hardware, software, and data communications devices[1].   
 * **Username**: A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account[1].
 * **Follower**: A person who follows or subscribes to another's posts on a social-media website[1].   
 * **Followee**: A person who is being tracked on a social media website or application[2].  
 * **Offline**: Operating independently of, or disconnected from, an associated computer[1].
-* **Trigger**: Anything, as an act or event, that serves as a stimulus and initiates or precipitates a reaction or series of reactions[1].   
-*  **Emoji**: A small digital picture or pictorial symbol that represents a thing, feeling, concept, etc[1].    
+* **Trigger**: Anything, as an act or event, that serves as a stimulus and initiates or precipitates a reaction or series of reactions[1].  
+*  **Feeling**: Feelings are states of emotion in the Moody application. They consist of happiness, sadness,anger, confusion, disgust, fear, shame, and surprise.
+*  **Emoji**: A small digital picture or pictorial symbol that represents a thing, feeling, concept, etc[1]. The Moody application uses an emoji to convey one of the seven possible "feelings" that are available for moods.  
 *  **Map**: A graphical depiction of the locations of the posted Moods.
 
 **Glossary Sources:** 
@@ -29,5 +32,4 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
 
