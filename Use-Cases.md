@@ -9,7 +9,7 @@
 * [8. Send A Follow Request](#8-send-a-follow-request)
 * [9. Accept A Follow Request](#9-accept-a-follow-request)
 * [10. View Followee’s Moods](#10-view-followees-moods)
-* [11. Add Location To Existing Mood](#11-add-location-to-existing-mood)
+* [11. Mood graph](#11-Mood-graph)
 * [12. View Your Moods Map](#view-your-moods-map)
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
 * [14. Update Offline Changes](#14-view-everyones-mood-map)
@@ -278,29 +278,28 @@
 
 -----------------------------------------------------------------------
 
-#11. Add Location To Existing Mood !!!!!!!!!!!!
-|Use Case Name         |Add Location To Existing Mood|
+#11. Mood graph !!!!!!!!!!!!
+|Use Case Name         |Mood graph|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
-|Goal                  |Add location to existing mood|
-|Trigger               |User click on edit button, choose add location|
-|Precondition          |There is an existing mood|
-|Postcondition         |Add location to this existing mood|
-|Qualities             |System responds in under 1s for add location to an existing mood|
+|Goal                  |Show user’s weekly moods on a graph (line chart)|
+|Trigger               |Users wants to view their weekly moods on a graph|
+|Precondition          |User has moods to display|
+|Postcondition         |Show user’s weekly moods on a graph|
+|Qualities             |System responds in under 1s for generate the graph|
 |Constraints           |Have GPS signal / can connect to internet|
-|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
+|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet|				
 |Includes              |      CreateAccount   |
 |Extends               |         |
 |Related Artifacts     |         |
-|Notes                 |         |
+|Notes                 | Calculate the average mood score (for example: Happy:1, Sad: -1) <br/> Generate the graph based on score for each day in this week        |
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |User wants to add location to an existing mood, click on edit button|                     |
-|          |              |System Check the event of click on edit button|
-|          |User edit location|                     |
-|          |              |System add location to this existing mood and save to database|
+|          |User want to view their weekly mood on a graph|                     |
+|          |              |System Check the event|
+|          || System generates user’s mood graph and displays it                     |
 
 -----------------------------------------------------------------------
 
