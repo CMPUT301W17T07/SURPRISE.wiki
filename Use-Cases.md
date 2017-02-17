@@ -282,17 +282,17 @@
 |Use Case Name         |Mood Graph|
 |:--------------------:|:-------:|
 |Participating Actors  |User|
-|Goal                  |Show user’s weekly moods on a graph (line chart)|
-|Trigger               |Users wants to view their weekly moods on a graph|
-|Precondition          |User has moods to display|
+|Goal                  |Show user’s most recent week of moods on a graph (line chart)|
+|Trigger               |Users wants to view their moods from the most recent week on a graph|
+|Precondition          |User has moods from most recent week to display|
 |Postcondition         |Show user’s weekly moods on a graph|
 |Qualities             |System responds in under 1s for generate the graph|
-|Constraints           |Have GPS signal / can connect to internet|
+|Constraints           |1. Can connect to internet|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet|				
 |Includes              |      CreateAccount   |
 |Extends               |         |
 |Related Artifacts     |         |
-|Notes                 | Calculate the average mood score (for example: Happy:1, Sad: -1) <br/> Generate the graph based on score for each day in this week        |
+|Notes                 | Graph generates the average "mood score" for a user's moods in the most recent week. The mood score is calculated by averaging the mood values of feeling (for example: Happy:1, Sad: -1) <br/> Generate the graph based on score for each day in this week, and then connects points in a line graph       |
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
