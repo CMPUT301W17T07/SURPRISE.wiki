@@ -344,6 +344,85 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
+# View Everyone's Mood Map
+|Use Case Name         |View Everyone's Mood Map|
+|:--------------------:|:-------:|
+|Participating Actors  |User|
+|Goal                  |Display everyone’s mood on map|
+|Trigger               |User click on map button|
+|Precondition          |User has an account / User want to view everyone’s mood map|
+|Postcondition         |Display everyone’s mood map|
+|Qualities             |System responds under one second for display everyone’s mood map|
+|Constraints           |Only displays moods within a 5km radius of current location|
+|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |User want to view everyone’s moods map within 5km and click on map button|                     |
+|          |              |System Check the event of click on map button|
+|          |User chooses view everyone|                     |
+|          |              |System display everyone’s mood map|
+
+-----------------------------------------------------------------------
+
+# Update Offline Changes
+|Use Case Name         |Update Offline Changes|
+|:--------------------:|:-------:|
+|Participating Actors  |User|
+|Goal                  |To make sure user can change their mood offline|
+|Trigger               |When use offline  |
+|Precondition          |Current offline status with changes/additions made|
+|Postcondition         |Puts all changes/additions online|
+|Qualities             |When use connect internet, mood change will update immediately|
+|Constraints           |User can save offline data in phone(enough space )|
+|Exceptions            |System do not have enough space for saving file <br/> 1.system show a message to remind people that need more space for saving offline data|				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |User change mood when offline|                     |
+|          |              |System check situation and know it is offline. Then save the data in phone |
+|          |User connect with internet|                     |
+|          |              |System update offline changes to online database|
+
+
+-----------------------------------------------------------------------
+
+# Search For Users
+|Use Case Name         |Search For Users|
+|:--------------------:|:-------:|
+|Participating Actors  |User|
+|Goal                  |Search for a specific user by username|
+|Trigger               |When use want to search a user|
+|Precondition          |User already exist in our database|
+|Postcondition         |Find the specific user with name |
+|Qualities             |System take 1s to find the person by name |
+|Constraints           |The user should exist in our database <br/> The device should connect to internet |
+|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> Can’t use taken usernames (user do not exist in  database) <br/> 1.System displays an error <br/> 2.system ask user to input another user name|				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |User want to search a specific user by name|                     |
+|          |              |Get the input from user and check it is exist in database <br/> If exist, it will display in screen,else show an error|
+|          |Find user or get a error message|                     |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
 # MoodName
 |Use Case Name         |         |
 |:--------------------:|:-------:|
