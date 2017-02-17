@@ -1,5 +1,4 @@
 **Glossary for Moody app:**
-  
 * **User**: A person who uses a compute[1].   
 * **Mood**: A state or quality of feeling at a particular time[1].   
 * **System**: A working combination of hardware, software, and data communications devices[1].   
@@ -11,6 +10,12 @@
 
 **Glossary Sources:** 
 * [1]Dictionary.com
+
+**References:**  
+
+Our app is modeled after the well known social media app Twitter in terms of look and functionality.  
+Some of the direct competitors are the other apps that allow you to save and track moods of specific   
+people that you follow.
 
 
 **License:**  
