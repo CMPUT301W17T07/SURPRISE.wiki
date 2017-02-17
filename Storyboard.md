@@ -32,7 +32,7 @@ The user will create and post his mood. The user's mood will contain a happy "fe
 [[images/2 - New Mood 2.png]]
 
 ## Step 4
-The user will then navigate to his profile page and see the mood displayed there.
+The user is taken to his profile page after posting the moods and the mood is then displayed there.
 
 [[images/2.1-Profile-State 1.png]]
 
