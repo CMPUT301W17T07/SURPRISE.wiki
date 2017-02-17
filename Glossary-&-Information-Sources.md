@@ -12,6 +12,7 @@
 * **Follow**:  An action in the Moody application that allows a user to view new moods posted by other users on their "homepage"
 * **Followers**:  A list of Moody users who follow another particular user
 * **Following**:  A list of Moody users who a particular Moody user follows  
+* **Pending Requests**: An item that is sent when a Moody user attempts to "follow" another user. A pending request can be accepted or declined. If a pending request is accepted the respective Moody users will be added to each other's following and follower lists. 
 * **Homepage**:  The opening page for returning users of the Moody application. It displays recent moods of a user's following list.
 * **Offline**: Operating independently of, or disconnected from, an associated computer[1].
 * **Trigger**: Anything, as an act or event, that serves as a stimulus and initiates or precipitates a reaction or series of reactions[1].  
