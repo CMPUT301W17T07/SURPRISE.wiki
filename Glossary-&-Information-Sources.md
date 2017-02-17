@@ -20,6 +20,7 @@
 * **Trigger**: Anything, as an act or event, that serves as a stimulus and initiates or precipitates a reaction or series of reactions[1].  
 *  **Feeling**: Feelings are states of emotion in the Moody application. They consist of happiness, sadness,anger, confusion, disgust, fear, shame, and surprise.
 *  **Emoji**: A small digital picture or pictorial symbol that represents a thing, feeling, concept, etc[1]. The Moody application uses an emoji to convey one of the seven possible "feelings" that are available for moods.  
+*  **Filter**: A method of narrowing down the moods displayed on the homepage, profile, or map based on feeling, date, or location.
 *  **Map**: A graphical depiction of the locations of the posted Moods.
 
 **Glossary Sources:** 
