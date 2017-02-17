@@ -6,7 +6,7 @@ Example | of how | to do
 # Use Cases
 | No. | Use Case Name |
 | :----:|:----:|
-| 01|[1. Create Account](#1.-create-account)|
+| 01|[1. CreateAccount](#1.-createaccount)|
 | 02| |
 | 03| |
 | 04| |
