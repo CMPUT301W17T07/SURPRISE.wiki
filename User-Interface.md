@@ -19,6 +19,7 @@ re-read descriptions
 * [Search Screen](#search-screen)
 * [Map Options Screen](#map-options-screen)
 * [Map Screen](#map-screen)
+* [Mood Graph](#mood-graph)
 
 
 
@@ -56,7 +57,7 @@ The tag a user screen is displayed when the user attempts to tag people who are 
 
 ## User Profile
 
-[[images/2.1-Profile.png]]
+[[images/2.1-Profile-State 1]]
 
 The user profile screen is displayed when the user clicks the profile icon on the toolbar on the bottom of the page. The profile screen displays the user's mood history and his profile picture. The mood history can be scrolled through just like the mood list on the user's home page. The profile screen displays the user's follower and following counts. The profile screen also notifies the user of any pending follow requests from other users. Additionally the profile screen provides the user the option of editing his profile info by clicking on the red pencil icon on the top-right corner of the screen.
 
@@ -125,4 +126,7 @@ The map options screen allows the user to filter moods similarly to the filter i
 
 The map screen displays results that were configured in the map options screen. It displays moods posted by users in the Moody application over a map of the user's current location within 5km.
 
+## Mood Graph
+
+[[images/19.1-moodGraph.png]]
 
