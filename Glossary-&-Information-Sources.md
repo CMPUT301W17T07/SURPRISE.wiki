@@ -3,7 +3,7 @@
 * **Mood**: A state or quality of feeling at a particular time[1]. The Moody application defines a mood as an item a user can post. A mood must contain a feeling and a date, and it also can optionally contain a photo, a message, a location, or a "social situation".
 * **Mood History**: A list of previous Moods that the user and those they follow have expressed. May be sorted or filtered in various ways.  
 * **Social Situation**: A social situation is an option a user has of modifying on a specific mood. A social situation allows them to "tag" other users who they are experiencing their mood event with. 
-* **Tag**: 
+* **Tag**: A method of attaching users to a social situation in the Moody application. Depicted as a symbol in the application when posting or editing a mood.
 * **System**: A working combination of hardware, software, and data communications devices[1].   
 * **Username**: A unique sequence of characters used to identify a user and allow access to a computer system, computer network, or online account[1].
 * **Follower**: A person who follows or subscribes to another's posts on a social-media website[1].   
