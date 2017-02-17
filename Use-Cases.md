@@ -55,8 +55,8 @@
 | :----:|:----:|
 | Participating Actors | User |
 | Goal | Add a new mood|
-| Trigger | user want to add a new mood |
-|Precondition|User want to add a new mood|
+| Trigger | user wants to add a new mood |
+|Precondition|user wants to add a new mood|
 |Postcondition|Add a new mood to mood history and update information in their Followers list|
 |Qualities|System responds in under 1s for updating new mood|
 |Constraints|Update new mood to database and show it in user list with satisfy format|
