@@ -21,7 +21,7 @@ Scenario:
 
 5. The user will then click on an older mood to expand it and view the entirety of its details.
 
-[[15.2-view user mood-State 2.png]]
+[[images/15.2-view user mood-State 2.png]]
 
 6. The user will then select the edit button on the expanded the view and edit the contents of the mood. 
 
@@ -39,4 +39,4 @@ profile page.
 
 9. The user will then return to the profile page and see that his follower count has increased.
 
-[[2.3-Profile-State 3]]
+[[images/2.3-Profile-State 3]]
