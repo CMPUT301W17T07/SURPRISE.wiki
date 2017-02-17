@@ -57,7 +57,7 @@ The tag a user screen is displayed when the user attempts to tag people who are 
 
 ## User Profile
 
-[[images/2.1-Profile-State 1]]
+[[images/2.1-Profile-State 1.png]]
 
 The user profile screen is displayed when the user clicks the profile icon on the toolbar on the bottom of the page. The profile screen displays the user's mood history and his profile picture. The mood history can be scrolled through just like the mood list on the user's home page. The profile screen displays the user's follower and following counts. The profile screen also notifies the user of any pending follow requests from other users. Additionally the profile screen provides the user the option of editing his profile info by clicking on the red pencil icon on the top-right corner of the screen.
 
