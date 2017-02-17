@@ -68,7 +68,7 @@ The view user mood screen is displayed when the user clicks on one of his or her
 
 ## Edit mood
 
-[[images/4.1-Edit Screen .png]]
+[[images/1 - Edit Screen.png]]
 
 The edit mood screen is displayed when the user clicks the edit icon on one of their moods. This element of the user interface allows the user to edit the feeling, message, and date of the mood. It also allows the user to remove the photo attached to their mood, or to upload a new or different photo to attach to their mood. The user is able to change their location by clicking on the pin icon. Finally, the user is also able to remove, or add new people tagged to their "social situation".
 
