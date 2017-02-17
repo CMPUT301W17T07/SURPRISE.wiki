@@ -1,7 +1,11 @@
 **Glossary for Moody app:**
-* **User**: A person who uses a computer[1].   
+* **User**: A person who uses the Moody application.   
 * **Mood**: A state or quality of feeling at a particular time[1]. The Moody application defines a mood as an item a user can post. A mood must contain a feeling and a date, and it also can optionally contain a photo, a message, a location, or a "social situation".
-* **Mood History**: A list of previous Moods that the user and those they follow have expressed. May be sorted or filtered in various ways.    
+* **Mood History**: A list of previous Moods that the user and those they follow have expressed. May be sorted or filtered in various ways.  
+* **Follow**:  An action in the Moody application that allows a user to view new moods posted by other users on their "homepage"
+* **Followers**:  A list of Moody users who follow another particular user
+* **Following**:  A list of Moody users who a particular Moody user follows
+* **Homepage**:  The opening page for returning users of the Moody application. It displays recent moods of a user's following list.
 * **Social Situation**: A social situation is an option a user has of modifying on a specific mood. A social situation allows them to "tag" other users who they are experiencing their mood event with. 
 * **Tag**: 
 * **System**: A working combination of hardware, software, and data communications devices[1].   
@@ -32,4 +36,3 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
