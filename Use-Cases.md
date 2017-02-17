@@ -34,7 +34,7 @@
 |Qualities|System responds in under 1s for create account|
 |Constraints|Must have a user name|
 |Exceptions|Can’t use taken usernames (must be unique to the database) <br/> 1.System displays an error <br/> 2.system returns to create account page|				
-|Includes|N/A|
+|Includes| N/A |
 |Extends|N/A|
 |Related Artifacts|N/A|
 |Notes||
@@ -61,7 +61,7 @@
 |Qualities|System responds in under 1s for updating new mood|
 |Constraints|Update new mood to database and show it in user list with satisfy format|
 |Exceptions|Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format|				
-|Includes|Create account |
+|Includes|CreateAccount |
 |Extends|N/A|
 |Related Artifacts|N/A|
 |Notes||
@@ -87,7 +87,7 @@
 |Qualities|System responds in under 1s for update new information|
 |Constraints|1.There is an existing mood in the database <br/>2.Satifly mood format|
 |Exceptions|Can’t add to database <br/> 1.system displays an error (error) <br/> 2.asking user to change the format|				
-|Includes|Create account |
+|Includes| CreateAccount |
 |Extends|Add Mood|
 |Related Artifacts|N/A|
 |Notes||
@@ -113,7 +113,7 @@
 |Qualities             |System responds in under 1s for remove this mood|
 |Constraints           |Update database after remove|
 |Exceptions            |         |				
-|Includes              |         |
+|Includes              | CreateAccount       |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -138,7 +138,7 @@
 |Qualities             |   System responds in under one seconds for display mood details      |
 |Constraints           |  Must have a mood       |
 |Exceptions            |   Can’t connect to internet <br/> 1.system displays an error (can’t connect internet)<br/> 2.asking user to check internet      |				
-|Includes              |         |
+|Includes              |     CreateAccount    |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -162,7 +162,7 @@
 |Qualities             | System responds in under 1s for list user's mood history        |
 |Constraints           | Connect to internet        |
 |Exceptions            | Can’t connect to internet <br/> 1.system displays an error (can’t connect internet)<br/> 2.asking user to check internet        |				
-|Includes              | Create a new account        |
+|Includes              | CreateAccount        |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -187,7 +187,7 @@
 |Qualities             | System responds in under 1s for list a filtering user's mood history        |
 |Constraints           | Filter mood history by requirement (date, mood, last week etc.)       |
 |Exceptions            | Can’t connect to internet <br/> 1.system displays an error (can’t connect internet)<br/> 2.asking user to check internet        |				
-|Includes              | View mood history        |
+|Includes              | View mood history, CreateAccount        |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -212,7 +212,7 @@
 |Qualities             | System responds in under 1s for send a follow request        |
 |Constraints           | Username should exist in database <br/> Search user by username or people nearby        |
 |Exceptions            | Requested user can not already be followed        |				
-|Includes              | N/A        |
+|Includes              | CreateAccount        |
 |Extends               | N/A        |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -238,7 +238,7 @@
 |Qualities             | System responds in under 1s for accepting a request        |
 |Constraints           | 1.Connect to internet <br/> 2.can not send more than one required at same time         |
 |Exceptions            | Sent too many request <br/> Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet        |				
-|Includes              |         |
+|Includes              |    CreateAccount     |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -264,7 +264,7 @@
 |Qualities             |System responds in under 1s for list the followee’s mood|
 |Constraints           |1.Connect to internet|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet|				
-|Includes              |Create an account, send a follow request|
+|Includes              | CreateAccount, send a follow request|
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -289,7 +289,7 @@
 |Qualities             |System responds in under 1s for add location to an existing mood|
 |Constraints           |Have GPS signal / can connect to internet|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
-|Includes              |         |
+|Includes              |      CreateAccount   |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -315,7 +315,7 @@
 |Qualities             |System responds in under 1s for add location to an existing mood|
 |Constraints           |Have GPS signal / can connect to internet|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/>   2.asking user to check internet <br/> <br/> Can’t get current location <br/>  1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
-|Includes              |         |
+|Includes              |   CreateAccount      |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -341,7 +341,7 @@
 |Qualities             |System responds under one second for display followee’s moods map|
 |Constraints           |Have GPS signal / can connect to internet|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
-|Includes              |         |
+|Includes              |    CreateAccount     |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -367,7 +367,7 @@
 |Qualities             |System responds under one second for display everyone’s mood map|
 |Constraints           |Only displays moods within a 5km radius of current location|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
-|Includes              |         |
+|Includes              |     CreateAccount    |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -393,7 +393,7 @@
 |Qualities             |When use connect internet, mood change will update immediately|
 |Constraints           |User can save offline data in phone(enough space )|
 |Exceptions            |System do not have enough space for saving file <br/> 1.system show a message to remind people that need more space for saving offline data|				
-|Includes              |         |
+|Includes              |       CreateAccount  |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -420,7 +420,7 @@
 |Qualities             |System take 1s to find the person by name |
 |Constraints           |The user should exist in our database <br/> The device should connect to internet |
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> Can’t use taken usernames (user do not exist in  database) <br/> 1.System displays an error <br/> 2.system ask user to input another user name|				
-|Includes              |         |
+|Includes              |  CreateAccount       |
 |Extends               |         |
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -445,7 +445,7 @@
 |Qualities             |System take 1s to display nearby users|
 |Constraints           |1.Connect to internet <br/> 2.allow app to get user’s current location <br/> 3.radius is 5km|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
-|Includes              |         |
+|Includes              |   CreateAccount      |
 |Extends               |Map|
 |Related Artifacts     |         |
 |Notes                 |         |
@@ -470,7 +470,7 @@
 |Qualities             |Take 1s to change picture and update to database|
 |Constraints           |Update a satisfy format|
 |Exceptions            |Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format|				
-|Includes              |         |
+|Includes              |   CreateAccount      |
 |Extends               |Create account|
 |Related Artifacts     |         |
 |Notes                 |         |
