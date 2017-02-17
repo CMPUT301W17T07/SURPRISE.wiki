@@ -120,9 +120,9 @@ Example | of how | to do
 |Postcondition         |    Displays selected moods details     |
 |Qualities             |   System responds in under one seconds for display mood details      |
 |Constraints           |  Must have a mood       |
-|Exceptions            |   Can’t connect to internet |
-                       |    1.system displays an error (can’t connect internet) |
-                       |    2.asking user to check internet      |				
+|Exceptions            |   Can’t connect to internet 
+                           1.system displays an error (can’t connect internet) 
+                           2.asking user to check internet      |				
 |Includes              |         |
 |Extends               |         |
 |Related Artifacts     |         |
