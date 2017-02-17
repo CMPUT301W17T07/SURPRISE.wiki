@@ -131,8 +131,6 @@ Example | of how | to do
 |:--------:|:------------:|:-------------------:|
 |          |  Chooses what mood details to display            |                     |
 |          |              |   Displays all details for the given mood                  |
-|          |              |                     |
-|          |              |                     |
 
 -----------------------------------------------------------------------
 
@@ -158,7 +156,6 @@ Example | of how | to do
 |          | User want to view their mood history, click on profile button             |                     |
 |          |              | Check the event of click on profile button                    |
 |          |              | System get the list of mood history and display on screen                    |
-|          |              |                     |
 
 -----------------------------------------------------------------------
 
@@ -183,8 +180,7 @@ Example | of how | to do
 |:--------:|:------------:|:-------------------:|
 |          | User want to view their filtering mood history, click on filter button             |                     |
 |          |              | Check the event of click on filter button                    |
-|          |              | System get the list of mood history after filter and display on screen                   |
-|          |              |                     |
+|          |              | System get the list of mood history after filter and display on screen|
 
 -----------------------------------------------------------------------
 
@@ -262,7 +258,6 @@ Example | of how | to do
 |          |User want to view their followee’s mood, open the app or click on home button|                     |
 |          |              |System Check the event of click on home button or user just open the app|
 |          |              |Display user’s followee’s mood on home page|
-|          |              |                     |
 
 -----------------------------------------------------------------------
 
@@ -419,33 +414,31 @@ Example | of how | to do
 |          |User want to search a specific user by name|                     |
 |          |              |Get the input from user and check it is exist in database <br/> If exist, it will display in screen,else show an error|
 |          |Find user or get a error message|                     |
-|          |              |                     |
 
 -----------------------------------------------------------------------
 
-# MoodName
-|Use Case Name         |         |
+# Show Nearby Users
+|Use Case Name         |Show Nearby Users|
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
-|Exceptions            |         |				
+|Participating Actors  |User|
+|Goal                  |Get user mood and location from map|
+|Trigger               |When user want to see their nearby user|
+|Precondition          |Online and allow app to use user’s current location|
+|Postcondition         |Display nearby users|
+|Qualities             |System take 1s to display nearby users|
+|Constraints           |1.Connect to internet <br/> 2.allow app to get user’s current location <br/> 3.radius is 5km|
+|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
 |Includes              |         |
-|Extends               |         |
+|Extends               |Map|
 |Related Artifacts     |         |
 |Notes                 |         |
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
+|          |User want to display their neighbors on map|                     |
+|          |              |Go to map and show what user asked|
+|          |Get information from map|                     |
 
 -----------------------------------------------------------------------
 
