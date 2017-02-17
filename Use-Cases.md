@@ -250,9 +250,7 @@ Example | of how | to do
 |Postcondition         |View a list of moods form followee|
 |Qualities             |System responds in under 1s for list the followee’s mood|
 |Constraints           |1.Connect to internet|
-|Exceptions            |Can’t connect to internet  
-1.system displays an error (can’t connect internet) 
-2.asking user to check internet|				
+|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet|				
 |Includes              |Create an account, send a follow request|
 |Extends               |         |
 |Related Artifacts     |         |
@@ -268,17 +266,17 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# MoodName
-|Use Case Name         |         |
+# Add Location To Existing Mood
+|Use Case Name         |Add Location To Existing Mood|
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
-|Exceptions            |         |				
+|Participating Actors  |User|
+|Goal                  |Add location to existing mood|
+|Trigger               |User click on edit button, choose add location|
+|Precondition          |There is an existing mood|
+|Postcondition         |Add location to this existing mood|
+|Qualities             |System responds in under 1s for add location to an existing mood|
+|Constraints           |Have GPS signal / can connect to internet|
+|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
 |Includes              |         |
 |Extends               |         |
 |Related Artifacts     |         |
@@ -287,24 +285,24 @@ Example | of how | to do
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
+|          |User wants to add location to an existing mood, click on edit button|                     |
+|          |              |System Check the event of click on edit button|
+|          |User edit location|                     |
+|          |              |System add location to this existing mood and save to database|
 
 -----------------------------------------------------------------------
 
-# MoodName
-|Use Case Name         |         |
+# View Your Moods Map
+|Use Case Name         |View Your Moods Map|
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
-|Exceptions            |         |				
+|Participating Actors  |User|
+|Goal                  |Show all user’s mood in a map|
+|Trigger               |Click on map button|
+|Precondition          |Have an account / user wants to view their moods map|
+|Postcondition         |Show user’s mood in a map|
+|Qualities             |System responds in under 1s for add location to an existing mood|
+|Constraints           |Have GPS signal / can connect to internet|
+|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/>   2.asking user to check internet <br/> <br/> Can’t get current location <br/>  1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
 |Includes              |         |
 |Extends               |         |
 |Related Artifacts     |         |
@@ -313,24 +311,24 @@ Example | of how | to do
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
+|          |User want to view their own moods map and click on map button|                     |
+|          |              |System Check the event of click on edit button|
+|          |User choose to view himself|                     |
+|          |              |System display user’s mood map|
 
 -----------------------------------------------------------------------
 
-# MoodName
-|Use Case Name         |         |
+# View Followee’s Moods Map
+|Use Case Name         |View Followee’s Moods Map|
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
-|Exceptions            |         |				
+|Participating Actors  |User|
+|Goal                  |Display user’s Followee’s moods map|
+|Trigger               |Click on map button|
+|Precondition          |User has an account / User wants to view their followee’s moods map|
+|Postcondition         |Display followee’s moods map on screen|
+|Qualities             |System responds under one second for display followee’s moods map|
+|Constraints           |Have GPS signal / can connect to internet|
+|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
 |Includes              |         |
 |Extends               |         |
 |Related Artifacts     |         |
@@ -339,10 +337,10 @@ Example | of how | to do
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
+|          |User want to view their followee’s moods map and click on map button|                     |
+|          |              |System Check the event of click on map button|
+|          |User choose to view their followee’s moods map|                     |
+|          |              |System display followee’s moods map|
 
 -----------------------------------------------------------------------
 
