@@ -442,26 +442,27 @@ Example | of how | to do
 
 -----------------------------------------------------------------------
 
-# MoodName
-|Use Case Name         |         |
+# Change Profile Picture
+|Use Case Name         |Change Profile Picture|
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
-|Exceptions            |         |				
+|Participating Actors  |User|
+|Goal                  |Change the Profile Picture for himself/herself|
+|Trigger               |When user click their image|
+|Precondition          |Have a profile picture but user want to change|
+|Postcondition         |Change the picture|
+|Qualities             |Take 1s to change picture and update to database|
+|Constraints           |Update a satisfy format|
+|Exceptions            |Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format|				
 |Includes              |         |
-|Extends               |         |
+|Extends               |Create account|
 |Related Artifacts     |         |
 |Notes                 |         |
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
-|          |              |                     |
+|          |User want to change picture|                     |
+|          |              |System show an view let user change picture |
+|          |User choose picture |                     |
+|          |              |System update picture to database|
+|          |User change the picture|                     |
