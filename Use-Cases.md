@@ -107,7 +107,7 @@
 |:--------------------:|:-------:|
 |Participating Actors  |       User  |
 |Goal                  |    Remove a selected mood     |
-|Trigger               |User click on remove button|
+|Trigger               |User wants to delete his or her mood|
 |Precondition          |There is a selected mood|
 |Postcondition         |      Remove this selected mood/ update mood history list   |
 |Qualities             |System responds in under 1s for remove this mood|
@@ -121,8 +121,8 @@
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|         |       User want to remove a mood, click on remove button        |                     |
-|          |              |Check the event of click remove button|
+|         |       User want to remove a mood        |                     |
+|          |              |Checks the event|
 |          |              |System remove this mood, update the mood history list and also update the database|
 
 -----------------------------------------------------------------------
