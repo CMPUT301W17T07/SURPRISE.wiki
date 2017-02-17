@@ -6,9 +6,12 @@ NOTE: In process of resizing all images to 304x540 to make them occupy less real
 * [View a mood](#view-a-mood)   
 * [Create a new mood](#create-a-new-mood)  
 * [Tag a user](#tag-a-user)  
-* [Edit mood](#edit-mood)    
 * [User Profile](#user-profile)   
 * [View user mood](#view-user-mood) 
+* [Edit mood](#edit-mood)   
+[Pending Requests Screen](#pending-requests-screen)
+ 
+
 
 
 ***
@@ -64,27 +67,36 @@ The view user mood screen is displayed when the user clicks on one of his or her
 
 [[images/4.1-Edit Screen .png]]
 
-Pending Requests Screen:
+The edit mood screen is displayed when the user clicks the edit icon on one of their moods. This element of the user interface allows the user to edit the feeling, message, and date of the mood. It also allows the user to remove the photo attached to their mood, or to upload a new or different photo to attach to their mood. The user is able to change their location by clicking on the pin icon. Finally, the user is also able to remove, or add new people tagged to their "social situation".
+
+## Pending Requests Screen
 
 [[images/3.1-Pending Requests Screen.png]]
 
-Edit Profile:
+The pending requests screen allows the user to view, and respond to any pending requests from other users of the Moody application. It is accessed from the user's profile page.
+
+## Edit Profile
 
 [[images/7.1-Edit profile.png]]
 
-Following Page:
+The edit profile screen allows the user to change his profile picture, or change his or her username to another unique username. It is accessed from the user's profile page.
+
+## Following Page
 
 [[images/8.1-Following Page.png]]
 
-Follower Page:
+The following page allows the user to view the list of other Moody user's that he or she follows. It is accessed from the user's profile page.
+
+## Follower Page
 
 [[images/9.1-Follower Screen.png]]
 
-Search/Filter Options Screen:
+The follower page allows the user to view the list of other Moody user's that are following him or her. It is accessed from the user's profile page.
+## Search/Filter Options Screen
 
 [[images/10.1-Search-Filter Screen.png]]
 
-Filter Screen:
+Filter Screen
 
 [[images/10.1-Filter Screen.png]]
 
