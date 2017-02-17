@@ -96,7 +96,7 @@
 |Basic Flow |User Intention|System Responsibility|
 | :----:|:----:|:----:|
 ||User want to change an old mood||
-|||System check the event of click edit button|
+|||System check the event|
 ||User edit the old mood||
 |||System update the new information for this mood|
 
