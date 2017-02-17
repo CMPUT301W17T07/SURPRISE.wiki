@@ -263,3 +263,133 @@ Example | of how | to do
 |          |              |                     |
 |          |              |                     |
 |          |              |                     |
+
+-----------------------------------------------------------------------
+
+# MoodName
+|Use Case Name         |         |
+|:--------------------:|:-------:|
+|Participating Actors  |         |
+|Goal                  |         |
+|Trigger               |         |
+|Precondition          |         |
+|Postcondition         |         |
+|Qualities             |         |
+|Constraints           |         |
+|Exceptions            |         |				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
+# MoodName
+|Use Case Name         |         |
+|:--------------------:|:-------:|
+|Participating Actors  |         |
+|Goal                  |         |
+|Trigger               |         |
+|Precondition          |         |
+|Postcondition         |         |
+|Qualities             |         |
+|Constraints           |         |
+|Exceptions            |         |				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
+# MoodName
+|Use Case Name         |         |
+|:--------------------:|:-------:|
+|Participating Actors  |         |
+|Goal                  |         |
+|Trigger               |         |
+|Precondition          |         |
+|Postcondition         |         |
+|Qualities             |         |
+|Constraints           |         |
+|Exceptions            |         |				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
+# MoodName
+|Use Case Name         |         |
+|:--------------------:|:-------:|
+|Participating Actors  |         |
+|Goal                  |         |
+|Trigger               |         |
+|Precondition          |         |
+|Postcondition         |         |
+|Qualities             |         |
+|Constraints           |         |
+|Exceptions            |         |				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+
+-----------------------------------------------------------------------
+
+# MoodName
+|Use Case Name         |         |
+|:--------------------:|:-------:|
+|Participating Actors  |         |
+|Goal                  |         |
+|Trigger               |         |
+|Precondition          |         |
+|Postcondition         |         |
+|Qualities             |         |
+|Constraints           |         |
+|Exceptions            |         |				
+|Includes              |         |
+|Extends               |         |
+|Related Artifacts     |         |
+|Notes                 |         |
+|Open Issues           |         |
+
+|Basic Flow|User Intention|System Responsibility|
+|:--------:|:------------:|:-------------------:|
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
+|          |              |                     |
