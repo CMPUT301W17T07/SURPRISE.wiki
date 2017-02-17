@@ -113,14 +113,16 @@ Example | of how | to do
 # ViewMoodDetails
 |Use Case Name         |View Mood Details|
 |:--------------------:|:-------:|
-|Participating Actors  |         |
-|Goal                  |         |
-|Trigger               |         |
-|Precondition          |         |
-|Postcondition         |         |
-|Qualities             |         |
-|Constraints           |         |
-|Exceptions            |         |				
+|Participating Actors  |User         |
+|Goal                  | Displays details of a selected mood        |
+|Trigger               |   Click on wanted mood      |
+|Precondition          |  Mood display must be present and have at least one mood in it       |
+|Postcondition         |    Displays selected moods details     |
+|Qualities             |   System responds in under one seconds for display mood details      |
+|Constraints           |  Must have a mood       |
+|Exceptions            |   Can’t connect to internet 
+1.system displays an error (can’t connect internet) 
+2.asking user to check internet      |				
 |Includes              |         |
 |Extends               |         |
 |Related Artifacts     |         |
@@ -129,8 +131,8 @@ Example | of how | to do
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------:|:------------:|:-------------------:|
-|          |              |                     |
-|          |              |                     |
+|          |  Chooses what mood details to display            |                     |
+|          |              |   Displays all details for the given mood                  |
 |          |              |                     |
 |          |              |                     |
 
@@ -211,4 +213,3 @@ Example | of how | to do
 |          |              |                     |
 |          |              |                     |
 |          |              |                     |
-
