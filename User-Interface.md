@@ -65,7 +65,7 @@ The view user mood screen is displayed when the user clicks on one of his or her
 
 ## Edit mood:
 
-[[images/1 - finaledit.png]]
+[[images/4.1-Edit Screen .png]]
 
 The edit mood screen is displayed when the user clicks the edit icon on one of their moods. This element of the user interface allows the user to edit the feeling, message, and date of the mood. It also allows the user to remove the photo attached to their mood, or to upload a new or different photo to attach to their mood. The user is able to change their location by clicking on the pin icon. Finally, the user is also able to remove, or add new people tagged to their "social situation".
 
@@ -95,6 +95,8 @@ The follower page allows the user to view the list of other Moody user's that ar
 ## Search/Filter Options Screen
 
 [[images/10.1-Search-Filter Screen.png]]
+
+The search/filter options screen is accessed when the user clicks the search/filter button on the toolbar at the bottom of the screen. It presents the user with 3 options. The first options offers the user the opportunity to search for other Moody users. The second option offers the user the opportunity to filter moods in their history or on their homepage. The third option allows the user to filter moods that are location based.
 
 Filter Screen
 
