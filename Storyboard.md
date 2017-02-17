@@ -1,5 +1,3 @@
-TO-DO: Create screen for the posted mood  
-make it look less shitty 
 
 Detailing a non-trivial scenario involving the utilization of the Moody application by a user.
 
@@ -68,3 +66,5 @@ The user will then return to the profile page and see that his follower count ha
 ##Storyboard Flow Chart
 
 [[images/main dia.png]]
+
+Flow chart depicting the progression through the scenario described above.
