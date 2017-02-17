@@ -41,9 +41,9 @@ The user will then click on an older mood to expand it and view the entirety of 
 [[images/15.2-view user mood-State 2.png]]
 
 ## Step 6
-The user will then select the edit button on the expanded the view and edit the contents of the mood. 
+The user will then select the edit button on the expanded the view and edit the contents of the mood. The user will edit the text on his mood and then complete the edit.
 
-[[images/5.1-Edit Screen 2.png]]       [[images/6.1-edited.png]] 
+a) [[images/5.1-Edit Screen 2.png]]     b) [[images/6.1-edited.png]] 
 
 ## Step 7
 The user will see the newly edited mood displayed on his profile, and will then notice the pending requests icon on his
@@ -54,7 +54,7 @@ profile page.
 ## Step 8
 The user will click on this button and then accept a follow request from another Moody user.
 
-[[images/3.1-Pending Requests Screen.png]]   [[images/3.2-Pending Requests Screen-State 2.png]]
+a) [[images/3.1-Pending Requests Screen.png]]  b) [[images/3.2-Pending Requests Screen-State 2.png]]
 
 ## Step 9
 The user will then return to the profile page and see that his follower count has increased.
