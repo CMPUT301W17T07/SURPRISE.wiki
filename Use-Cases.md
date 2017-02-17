@@ -11,6 +11,13 @@ Example | of how | to do
 * [5. ViewMoodDetails](#5-viewmooddetails)
 * [6. View Mood History](#6-view-mood-history)
 * [7. Filter Mood History](#7-filter-mood-history)
+[8. Send A Follow Request](#8-send-a-follow-request)
+[9. Accept A Follow Request](#9-accept-a-follow-request)
+[10. View Followee’s Moods](#10-view-followees-moods)
+[11. Add Location To Existing Mood](#11-add-location-to-existing-mood)
+[12. View Your Moods Map](#view-your-moods-map)
+[13. View Followee’s Moods Map](#13-view-followees-moods-map)
+[14. View Everyone's Mood Map](#14-view-everyones-mood-map)
 
 
 -----------------------------------------------------------------------
