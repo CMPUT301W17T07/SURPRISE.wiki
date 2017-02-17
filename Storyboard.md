@@ -1,12 +1,25 @@
+TO-DO: Create screen for the posted mood
+
 Detailing a non-trivial scenario involving the utilization of the Moody application by a user.
 
 Scenario: 
 
 1. This scenario will involve the user GeorgeC first starting the Moody application on the homepage.
+
+[[images/1.1-Main View .png]]
+
 2. The user will then click on the "create mood" button (the quill symbol on the toolbar at the bottom of the screen)
+
+[[images/3.1-New Mood.png]]
+
 3. The user will create and post his mood. (Detail what will be in the mood)
 4. The user will then navigate to his profile page and see the mood displayed there.
+
+[[images/2.1-Profile.png]]
+
 5. The user will then click on an older mood to expand it and view the entirety of its details.
+
+
 6. The user will then select the edit button on the expanded the view and edit the contents of the mood. 
 
 [[images/5.1-Edit Screen 2.png]]       [[images/6.1-edited.png]] 
