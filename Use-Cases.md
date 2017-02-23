@@ -26,7 +26,7 @@
 | Use Case Name | CreateAccount |
 | :----:|:----:|
 | Participating Actors | User|
-| Goal | Create a new account (name,images, birthday,description for user)|
+| Goal | Create a new account (name and profile image for user)|
 | Trigger | When user open the app the first time |
 |Precondition|No current user account made|
 |Postcondition|Get a new account|
