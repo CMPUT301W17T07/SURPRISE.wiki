@@ -16,4 +16,4 @@
 
 #### User Interface Mockup and Storyboard
 
-* Noted that certain elements of UI and storyboard are beyond basic scope of assignment requirements (ability to view follower and follower lists and respective counts) and are considering them as additional features only to be implemented if time permits at the end of project part 5
+* Noted that certain elements of UI and storyboard are beyond basic scope of assignment requirements (i.e. ability to view follower and follower lists and respective counts) and are considering them as additional features only to be implemented if time permits towards the end of project part 5
