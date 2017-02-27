@@ -5,17 +5,17 @@ This is our tentative release plan for the Moody application. We have divided up
 If major hiccups arise during development the functionality of project part 5 will be scaled back to focus exclusively on the requirements explicitly requested for the assignment.
 
 ##Major use cases for Project Part 4:
-| Use Case Name | CreateAccount |
+| Use Case Name | Relevant User interface |
 | :----|:----|
-####1. Create Account |  
-####2. Add Mood  
-####3. Edit Mood  
-####4. Delete Mood  
-####5. View Mood Details  
-####6. View Mood History  
-####8. Send a Follow Request  
-####9. Accept a Follow Request 
-####10. View Followee's Moods   
+1. Create Account |   1
+2. Add Mood |  4  
+3. Edit Mood  | 8
+4. Delete Mood  | 7
+5. View Mood Details | 7 
+6. View Mood History  | 6
+8. Send a Follow Request | 15  
+9. Accept a Follow Request | 9
+10. View Followee's Moods | 2   
 
 ##Use cases to be deferred for Project Part 5:
 
