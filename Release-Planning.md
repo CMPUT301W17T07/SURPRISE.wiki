@@ -5,8 +5,9 @@ This is our tentative release plan for the Moody application. We have divided up
 If major hiccups arise during development the functionality of project part 5 will be scaled back to focus exclusively on the requirements explicitly requested for the assignment.
 
 ##Major use cases for Project Part 4:
-####     use case.       | Relevant User interface
-####1. Create Account   
+| Use Case Name | CreateAccount |
+| :----|:----|
+####1. Create Account |  
 ####2. Add Mood  
 ####3. Edit Mood  
 ####4. Delete Mood  
