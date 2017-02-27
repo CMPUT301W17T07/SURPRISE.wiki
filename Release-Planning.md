@@ -1,6 +1,6 @@
 ## Release Plan
 
-This is our tentative release plan for the Moody application. We have divided up the use cases we devised for our application, and assigned them to either project part 4 or 5 based on their value to the core functionality. The use cases are numbered accordingly to how they are listed on the use cases page.
+This is our tentative release plan for the Moody application. We have divided up the use cases we devised for our application, and assigned them to either project part 4 or 5 based on their value to the core functionality. The use cases and user interface screens are numbered accordingly to how they are listed on the use cases/user interface pages.
 
 If major hiccups arise during development the functionality of project part 5 will be scaled back to focus exclusively on the requirements explicitly requested for the assignment.
 
@@ -8,7 +8,7 @@ If major hiccups arise during development the functionality of project part 5 wi
 
 Plan to test out synching of information from offline to online during part 4 and complete it early in part 5.
 
-| Use Case Name | Relevant User interface | Internal Deadlines |
+| Use Case Name | Relevant User Interface Screens | Internal Deadlines |
 | :----|:----|:----|
 1. Create Account |   1 | March 4
 2. Add Mood |  4, 5  |March 4
@@ -23,7 +23,7 @@ Plan to test out synching of information from offline to online during part 4 an
 
 ##Use cases to be deferred for Project Part 5 (APRIL 3):
 
-| Use Case Name | Relevant User interface | Internal Deadlines | Priority |
+| Use Case Name | Relevant User Interface Screens | Internal Deadlines | Priority |
 | :----|:----|:----|:----|
 7. Filter Mood History  | 13, 14 |March 20 | High
 11. Mood Graph | 18 | April 1 | Low (Optional "WOW feature")
