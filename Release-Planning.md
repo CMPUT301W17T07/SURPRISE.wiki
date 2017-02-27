@@ -11,7 +11,7 @@ If major hiccups arise during development the functionality of project part 5 wi
 2. Add Mood |  4  |
 3. Edit Mood  | 8|
 4. Delete Mood  | 7|
-5. View Mood Details | 7 |
+5. View Mood Details | 3 |
 6. View Mood History  | 6|
 8. Send a Follow Request | 15|  
 9. Accept a Follow Request | 9|
