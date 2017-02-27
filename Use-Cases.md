@@ -421,8 +421,7 @@
 |Includes              |   CreateAccount      |
 |Extends               |Map|
 |Related Artifacts     |         |
-|Notes                 | As based on assignment requirement: "US 06.04.01
-As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location."        |
+|Notes                 | As based on assignment requirement: "US 06.04.01 As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location."        |
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
