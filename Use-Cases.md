@@ -14,7 +14,7 @@
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
 * [14. Update Offline Changes](#14-view-everyones-mood-map)
 * [15. Search For Users](#15-search-for-users)
-* [16. CreateMoodMap](#16-createmoodmap)
+* [16. CreateNearbyMoodMap](#16-createnearbymoodmap)
 * [17. Edit Profile](#17-edit-profile)
 
 
@@ -407,12 +407,12 @@
 
 -----------------------------------------------------------------------
 
-#16. CreateMoodMap
+#16. CreateNearbyMoodMap
 |Use Case Name         |CreateMoodMap|
 |:--------------------|:-------|
 |Participating Actors  |User|
-|Goal                  |Generate a location based mood map based on the user's selected map filters|
-|Trigger               |When the user wants to see a map of location based moods|
+|Goal                  |Generate a location based mood map based of recent moods within 5km|
+|Trigger               |When the user wants to see a map of location based moods of nearby users|
 |Precondition          |User is online and user allows app to use user’s current location|
 |Postcondition         |Display location based moods based on user's selection|
 |Qualities             |System take 1s to display nearby users|
@@ -421,7 +421,8 @@
 |Includes              |   CreateAccount      |
 |Extends               |Map|
 |Related Artifacts     |         |
-|Notes                 |         |
+|Notes                 | As based on assignment requirement: "US 06.04.01
+As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location."        |
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
