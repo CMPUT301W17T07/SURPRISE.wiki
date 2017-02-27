@@ -1,4 +1,4 @@
-Moody UML Diagram Version 0.2:
+Moody UML Diagram Version 0.3:
 
 
 [[images/MoodyUML.png]]
