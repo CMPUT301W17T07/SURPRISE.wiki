@@ -5,25 +5,27 @@ This is our tentative release plan for the Moody application. We have divided up
 If major hiccups arise during development the functionality of project part 5 will be scaled back to focus exclusively on the requirements explicitly requested for the assignment.
 
 ##Major use cases for Project Part 4:
-| Use Case Name | Relevant User interface |
-| :----|:----|
-1. Create Account |   1
-2. Add Mood |  4  
-3. Edit Mood  | 8
-4. Delete Mood  | 7
-5. View Mood Details | 7 
-6. View Mood History  | 6
-8. Send a Follow Request | 15  
-9. Accept a Follow Request | 9
-10. View Followee's Moods | 2   
+| Use Case Name | Relevant User interface | Internal Deadlines |
+| :----|:----|:----|
+1. Create Account |   1 |
+2. Add Mood |  4  |
+3. Edit Mood  | 8|
+4. Delete Mood  | 7|
+5. View Mood Details | 7 |
+6. View Mood History  | 6|
+8. Send a Follow Request | 15|  
+9. Accept a Follow Request | 9|
+10. View Followee's Moods | 2  | 
 
 ##Use cases to be deferred for Project Part 5:
 
-####7. Filter Mood History  
-####11. Mood Graph  
-####12. View User's Moods Map  
-####13. View Followee's Moods Map  
-####14. Update Offline Changes  
-####15. Search for Users  
-####16. CreateMoodMap  
-####17. Edit Profile  
+| Use Case Name | Relevant User interface | Internal Deadlines |
+| :----|:----|:----|
+7. Filter Mood History  | 13, 14 |
+11. Mood Graph | 18 |
+12. View User's Moods Map  | 16, 17 |
+13. View Followee's Moods Map  | 16, 17 |
+14. Update Offline Changes  
+15. Search for Users  | 15 |
+16. CreateMoodMap   | 16, 17 |
+17. Edit Profile  | 10 |
