@@ -59,7 +59,7 @@
 |Postcondition|Add a new mood to mood history and update information in their Followers list|
 |Qualities|System responds in under 1s for updating new mood|
 |Constraints|Update new mood to database and show it in user list with satisfy format|
-|Exceptions|Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format|				
+|Exceptions|Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format if mood constraints are not met <br/> - i.e. uploaded image is larger than size constraint|				
 |Includes|CreateAccount |
 |Extends|N/A|
 |Related Artifacts|N/A|
@@ -85,7 +85,7 @@
 |Postcondition|Update the new information|
 |Qualities|System responds in under 1s for update new information|
 |Constraints|1.There is an existing mood in the database <br/>2.Satisfy mood format|
-|Exceptions|Can’t add to database <br/> 1. system displays an error (error) <br/> 2. asking user to change the format|				
+|Exceptions|Can’t add to database <br/> 1. system displays an error (error) <br/> 2. asking user to change the format if mode constraints are not met <br/> - i.e. image is larger than size constraint|				
 |Includes| CreateAccount |
 |Extends|Add Mood|
 |Related Artifacts|N/A|
