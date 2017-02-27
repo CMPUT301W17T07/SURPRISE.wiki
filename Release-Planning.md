@@ -6,7 +6,7 @@ If major hiccups arise during development the functionality of project part 5 wi
 
 ##Major use cases for Project Part 4 (MARCH 13):
 
-Plan to test out synching of information from offline to online during part 4 and complete it early in part 5.
+Note: Plan to test out synching of information from offline to online during part 4 and complete it early in part 5. Social situation implementation detailed in user interface screen 5 will be scaled back for project part 4 (the ability to tag users within a mood). For project part 4, we will focus on implementing the simpler social situation scenario outlined in the assignment (indicating whether the user is: alone, with someone else, in a crowd, etc.).
 
 | Use Case Name | Relevant User Interface Screens | Internal Deadlines |
 | :----|:----|:----|
@@ -32,4 +32,4 @@ Plan to test out synching of information from offline to online during part 4 an
 14. Update Offline Changes  | | March 16 | High
 16. CreateNearbyMoodMap   | 16, 17 | March 25 |Medium
 17. Edit Profile  | 10 | April 1 | Low (optional feature)
-Additional UI Screens and Features (i.e. follower screen, following screen, etc.) | 11, 12 | April 1| Low (optional feature)
+Additional UI Screens and Features (i.e. follower screen, following screen, social situation etc.) | 11, 12 | April 1| Low (optional feature)
