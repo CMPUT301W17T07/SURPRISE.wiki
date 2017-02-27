@@ -5,6 +5,9 @@ This is our tentative release plan for the Moody application. We have divided up
 If major hiccups arise during development the functionality of project part 5 will be scaled back to focus exclusively on the requirements explicitly requested for the assignment.
 
 ##Major use cases for Project Part 4 (MARCH 13):
+
+Plan to test out synching of information from offline to online during part 4 and complete it early in part 5.
+
 | Use Case Name | Relevant User interface | Internal Deadlines |
 | :----|:----|:----|
 1. Create Account |   1 | March 4
