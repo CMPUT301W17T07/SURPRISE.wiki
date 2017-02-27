@@ -14,7 +14,7 @@
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
 * [14. Update Offline Changes](#14-view-everyones-mood-map)
 * [15. Search For Users](#15-search-for-users)
-* [16. Show Nearby Users](#16-show-nearby-users)
+* [16. CreateNearbyMoodMap](#16-createnearbymoodmap)
 * [17. Edit Profile](#17-edit-profile)
 
 
@@ -24,7 +24,7 @@
 
 #1. CreateAccount
 | Use Case Name | CreateAccount |
-| :----:|:----:|
+| :----|:----|
 | Participating Actors | User|
 | Goal | Create a new account (name and profile image for user)|
 | Trigger | When user open the app the first time |
@@ -40,7 +40,7 @@
 |Open Issues||
 
 |Basic Flow |User Intention|System Responsibility|
-| :----:|:----:|:----:|
+| :----|:----|:----|
 |||Determine if user has already created account on device|
 |||If no previous account on device, prompt user to create a new user name|
 ||Submit creative username (optionally submit profile picture as well)||
@@ -51,7 +51,7 @@
 
 #2. AddMood
 | Use Case Name | AddMood |
-| :----:|:----:|
+| :----|:----|
 | Participating Actors | User |
 | Goal | Add a new mood|
 | Trigger | User wants to add a new mood |
@@ -59,7 +59,7 @@
 |Postcondition|Add a new mood to mood history and update information in their Followers list|
 |Qualities|System responds in under 1s for updating new mood|
 |Constraints|Update new mood to database and show it in user list with satisfy format|
-|Exceptions|Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format|				
+|Exceptions|Can’t add to database <br/> 1.system displays an error (format error) <br/> 2.asking user to change the format if mood constraints are not met <br/> - i.e. uploaded image is larger than size constraint|				
 |Includes|CreateAccount |
 |Extends|N/A|
 |Related Artifacts|N/A|
@@ -67,7 +67,7 @@
 |Open Issues||
 
 |Basic Flow |User Intention|System Responsibility|
-| :----:|:----:|:----:|
+| :----|:----|:----|
 ||User want to add a now mood||
 |||Check that the user submits the mood|
 ||Write the information about the new mood (message, location,specific image to represent mood...)||
@@ -77,15 +77,15 @@
 
 #3. EditMood
 | Use Case Name | EditMood |
-| :----:|:----:|
+| :----|:----|
 | Participating Actors | User |
 | Goal | User want to change a old mood|
 | Trigger | User wants to edit a mood |
 |Precondition|There is an old mood|
 |Postcondition|Update the new information|
 |Qualities|System responds in under 1s for update new information|
-|Constraints|1.There is an existing mood in the database <br/>2.Satifly mood format|
-|Exceptions|Can’t add to database <br/> 1.system displays an error (error) <br/> 2.asking user to change the format|				
+|Constraints|1.There is an existing mood in the database <br/>2.Satisfy mood format|
+|Exceptions|Can’t add to database <br/> 1. system displays an error (error) <br/> 2. asking user to change the format if mode constraints are not met <br/> - i.e. image is larger than size constraint|				
 |Includes| CreateAccount |
 |Extends|Add Mood|
 |Related Artifacts|N/A|
@@ -93,7 +93,7 @@
 |Open Issues||
 
 |Basic Flow |User Intention|System Responsibility|
-| :----:|:----:|:----:|
+| :----|:----|:----|
 ||User want to change an old mood||
 |||System check the event|
 ||User edit the old mood||
@@ -103,7 +103,7 @@
 
 #4. DeleteMood
 |Use Case Name         |  DeleteMood       |
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |       User  |
 |Goal                  |    Remove a selected mood     |
 |Trigger               |User wants to delete his or her mood|
@@ -119,7 +119,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |         |       User want to remove a mood        |                     |
 |          |              |Checks the event|
 |          |              |System remove this mood, update the mood history list and also update the database|
@@ -128,7 +128,7 @@
 
 #5. ViewMoodDetails
 |Use Case Name         |View Mood Details|
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |User         |
 |Goal                  | Displays details of a selected mood        |
 |Trigger               |   Click on desired mood      |
@@ -144,7 +144,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          |  Chooses what mood details to display            |                     |
 |          |              |   Displays all details for the given mood                  |
 
@@ -152,7 +152,7 @@
 
 #6. View Mood History
 |Use Case Name         |    View Mood History     |
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |  User       |
 |Goal                  | Display user's mood history        |
 |Trigger               | User wants to check his or her mood history       |
@@ -168,7 +168,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          | User want to view their mood history            |                     |
 |          |              | Checks the event                     |
 |          |              | System get the list of mood history and display on screen                    |
@@ -178,7 +178,7 @@
 
 #7. Filter Mood History
 |Use Case Name         | Filter Mood History        |
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  | User        |
 |Goal                  | Filter either the user's mood history or the user’s following list’s moods and display them on the screen        |
 |Trigger               | User wants to filter moods        |
@@ -194,7 +194,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          | User want to view their filtered mood history             |                     |
 |          |              | Checks the event              |
 |          |              | System get the list of mood history after filtering and displays on screen|
@@ -203,7 +203,7 @@
 
 #8. Send A Follow Request
 |Use Case Name         | Send A Follow Request        |
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  | User        |
 |Goal                  | Sends a request to another user to allow following of their moods        |
 |Trigger               | User searches for another user and sends request         |
@@ -219,7 +219,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          | Search for desired user by username             |                     |
 |          |              | Display available users with given username                    |
 |          | Choose wanted followee             |                     |
@@ -229,7 +229,7 @@
 
 #9. Accept A Follow Request
 |Use Case Name         | Accept A Follow Request        |
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  | User        |
 |Goal                  | Accept a request from another user        |
 |Trigger               | Accept request       |
@@ -245,7 +245,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          | Get a request message             |                     |
 |          |              |  Display request message                   |
 |          | Click one accept or refuse             |                     |
@@ -255,7 +255,7 @@
 
 #10. View Followee’s Moods
 |Use Case Name         |View Followee’s Moods|
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |User|
 |Goal                  |User want to view their followee’s moods|
 |Trigger               |Open the app or view homepage|
@@ -271,7 +271,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          |User want to view their followee’s mood, open the app visit homepage|                     |
 |          |              |System checks the event of or user opens the app|
 |          |              |Display user’s followee’s mood on home page|
@@ -280,7 +280,7 @@
 
 #11. Mood Graph
 |Use Case Name         |Mood Graph|
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |User|
 |Goal                  |Show user’s most recent week of moods on a graph (line chart)|
 |Trigger               |Users wants to view their moods from the most recent week on a graph|
@@ -296,7 +296,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          |User want to view their weekly mood on a graph|                     |
 |          |              |System Check the event|
 |          || System generates user’s mood graph and displays it                     |
@@ -305,7 +305,7 @@
 
 #12. View User's Moods Map
 |Use Case Name         |View User's Moods Map|
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |User|
 |Goal                  |Show user’s moods on a map|
 |Trigger               |Users wants to display location based moods on map|
@@ -321,7 +321,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          |User want to view their own moods map|                     |
 |          |              |System Check the event|
 |          |User's chooses specific types of moods to display|                     |
@@ -331,7 +331,7 @@
 
 #13. View Followee’s Moods Map
 |Use Case Name         |View Followee’s Moods Map|
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |User|
 |Goal                  |Display user’s Followee’s moods map|
 |Trigger               |User wants to display followee's moods map|
@@ -347,7 +347,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          |User want to view their followee’s moods map |                     |
 |          |              |System Check the event |
 |          |User chooses to view their followee’s moods map|                     |
@@ -357,7 +357,7 @@
 
 #14. Update Offline Changes
 |Use Case Name         |Update Offline Changes|
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |User|
 |Goal                  |To make sure a user can add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.|
 |Trigger               |When user is offline and wants to modify their moods  |
@@ -373,7 +373,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          |User change mood when offline|                     |
 |          |              |System check situation and know it is offline. Then save the data in phone |
 |          |User connect with internet|                     |
@@ -384,7 +384,7 @@
 
 #15. Search For Users
 |Use Case Name         |Search For Users|
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |User|
 |Goal                  |Search for a specific user by username|
 |Trigger               |When user wants to search another user|
@@ -400,32 +400,32 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          |User want to search a specific user by name|                     |
 |          |              |Get the input from user and check it is exist in database <br/> If exist, it will display in screen,else show an error|
 |          |Find user or get a error message|                     |
 
 -----------------------------------------------------------------------
 
-#16. Show Nearby Users
-|Use Case Name         |Show Nearby Users|
-|:--------------------:|:-------:|
+#16. CreateNearbyMoodMap
+|Use Case Name         |CreateMoodMap|
+|:--------------------|:-------|
 |Participating Actors  |User|
-|Goal                  |Get user mood and location from map|
-|Trigger               |When user want to see their nearby user|
-|Precondition          |Online and allow app to use user’s current location|
-|Postcondition         |Display nearby users|
+|Goal                  |Generate a location based mood map based of recent moods within 5km|
+|Trigger               |When the user wants to see a map of location based moods of nearby users|
+|Precondition          |User is online and user allows app to use user’s current location|
+|Postcondition         |Display location based moods based on user's selection|
 |Qualities             |System take 1s to display nearby users|
 |Constraints           |1.Connect to internet <br/> 2.allow app to get user’s current location <br/> 3.radius is 5km|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
 |Includes              |   CreateAccount      |
 |Extends               |Map|
 |Related Artifacts     |         |
-|Notes                 |         |
+|Notes                 | As based on assignment requirement: "US 06.04.01 As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location."        |
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          |User want to display their neighbors on map|                     |
 |          |              |Go to map and show what user asked|
 |          |Get information from map|                     |
@@ -434,7 +434,7 @@
 
 #17. Edit Profile
 |Use Case Name         |Edit Profile|
-|:--------------------:|:-------:|
+|:--------------------|:-------|
 |Participating Actors  |User|
 |Goal                  |User changes profile information (username and profile picture)|
 |Trigger               |When user edits their profile|
@@ -450,7 +450,7 @@
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
-|:--------:|:------------:|:-------------------:|
+|:--------|:------------|:-------------------|
 |          |User wants to edit profile|                     |
 |          |              |System shows user an edit profile screen|
 |          |User chooses new profile picture or/and username |                     |
