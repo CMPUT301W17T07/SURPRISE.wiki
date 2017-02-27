@@ -14,7 +14,7 @@
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
 * [14. Update Offline Changes](#14-view-everyones-mood-map)
 * [15. Search For Users](#15-search-for-users)
-* [16. Show Nearby Users](#16-show-nearby-users)
+* [16. CreateMoodMap](#16-createmoodmap)
 * [17. Edit Profile](#17-edit-profile)
 
 
@@ -407,14 +407,14 @@
 
 -----------------------------------------------------------------------
 
-#16. Show Nearby Users
-|Use Case Name         |Show Nearby Users|
+#16. CreateMoodMap
+|Use Case Name         |CreateMoodMap|
 |:--------------------|:-------|
 |Participating Actors  |User|
-|Goal                  |Get user mood and location from map|
-|Trigger               |When user want to see their nearby user|
-|Precondition          |Online and allow app to use user’s current location|
-|Postcondition         |Display nearby users|
+|Goal                  |Generate a location based mood map based on the user's selected map filters|
+|Trigger               |When the user wants to see a map of location based moods|
+|Precondition          |User is online and user allows app to use user’s current location|
+|Postcondition         |Display location based moods based on user's selection|
 |Qualities             |System take 1s to display nearby users|
 |Constraints           |1.Connect to internet <br/> 2.allow app to get user’s current location <br/> 3.radius is 5km|
 |Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet <br/> <br/> Can’t get current location <br/> 1.system displays an error (can’t get current location) <br/> 2.asking user to check setting|				
