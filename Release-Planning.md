@@ -25,7 +25,7 @@ If major hiccups arise during development the functionality of project part 5 wi
 11. Mood Graph | 18 |
 12. View User's Moods Map  | 16, 17 |
 13. View Followee's Moods Map  | 16, 17 |
-14. Update Offline Changes  
+14. Update Offline Changes  | |
 15. Search for Users  | 15 |
 16. CreateMoodMap   | 16, 17 |
 17. Edit Profile  | 10 |
