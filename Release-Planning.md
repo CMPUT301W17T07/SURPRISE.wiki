@@ -7,14 +7,14 @@ If major hiccups arise during development the functionality of project part 5 wi
 Major use cases for Project Part 4:
 
 ####1. Create Account   
-###2. Add Mood  
-#3. Edit Mood  
-#4. Delete Mood  
-#5. View Mood Details  
-#6. View Mood History  
-#8. Send a Follow Request  
-#9. Accept a Follow Request 
-#10. View Followee's Moods   
+####2. Add Mood  
+####3. Edit Mood  
+####4. Delete Mood  
+####5. View Mood Details  
+####6. View Mood History  
+####8. Send a Follow Request  
+####9. Accept a Follow Request 
+####10. View Followee's Moods   
 
 Use cases to be deferred for Project Part 5:
 
@@ -26,5 +26,4 @@ Use cases to be deferred for Project Part 5:
 15. Search for Users  
 16. CreateMoodMap  
 17. Edit Profile  
-
 
