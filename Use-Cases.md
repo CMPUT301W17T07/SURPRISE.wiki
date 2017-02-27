@@ -84,8 +84,8 @@
 |Precondition|There is an old mood|
 |Postcondition|Update the new information|
 |Qualities|System responds in under 1s for update new information|
-|Constraints|1.There is an existing mood in the database <br/>2.Satifly mood format|
-|Exceptions|Can’t add to database <br/> 1.system displays an error (error) <br/> 2.asking user to change the format|				
+|Constraints|1.There is an existing mood in the database <br/>2.Satisfy mood format|
+|Exceptions|Can’t add to database <br/> 1. system displays an error (error) <br/> 2. asking user to change the format|				
 |Includes| CreateAccount |
 |Extends|Add Mood|
 |Related Artifacts|N/A|
