@@ -32,3 +32,4 @@ Plan to test out synching of information from offline to online during part 4 an
 14. Update Offline Changes  | | March 16 | High
 16. CreateNearbyMoodMap   | 16, 17 | March 25 |Medium
 17. Edit Profile  | 10 | April 1 | Low (optional feature)
+Additional UI Screens and Features (i.e. follower screen, following screen, etc.) | 11, 12 | April 1| Low (optional feature)
