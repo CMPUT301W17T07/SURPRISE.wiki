@@ -16,16 +16,16 @@ If major hiccups arise during development the functionality of project part 5 wi
 8. Send a Follow Request | 15|  March 10
 9. Accept a Follow Request | 9| March 10
 10. View Followee's Moods | 2  | March 10
+15. Search for Users  | 15 | March 8
 
 ##Use cases to be deferred for Project Part 5 (APRIL 3):
 
-| Use Case Name | Relevant User interface | Internal Deadlines |
-| :----|:----|:----|
-7. Filter Mood History  | 13, 14 |
-11. Mood Graph | 18 |
-12. View User's Moods Map  | 16, 17 |
-13. View Followee's Moods Map  | 16, 17 |
-14. Update Offline Changes  | |
-15. Search for Users  | 15 |
-16. CreateMoodMap   | 16, 17 |
-17. Edit Profile  | 10 |
+| Use Case Name | Relevant User interface | Internal Deadlines | Priority |
+| :----|:----|:----|:----|
+7. Filter Mood History  | 13, 14 |March 20 | High
+11. Mood Graph | 18 | April 1 | Low (Optional wow feature)
+12. View User's Moods Map  | 16, 17 |March 25| Medium 
+13. View Followee's Moods Map  | 16, 17 | March 25| Medium
+14. Update Offline Changes  | | March 16 | High
+16. CreateNearbyMoodMap   | 16, 17 | March 25 |Medium
+17. Edit Profile  | 10 | April 1 | Low (optional feature)
