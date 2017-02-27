@@ -18,13 +18,13 @@ Major use cases for Project Part 4:
 
 Use cases to be deferred for Project Part 5:
 
-7. Filter Mood History  
-11. Mood Graph  
-12. View User's Moods Map  
-13. View Followee's Moods Map  
-14. Update Offline Changes  
-15. Search for Users  
-16. CreateMoodMap  
-17. Edit Profile  
+7) Filter Mood History  
+11) Mood Graph  
+12) View User's Moods Map  
+13) View Followee's Moods Map  
+14) Update Offline Changes  
+15) Search for Users  
+16) CreateMoodMap  
+17) Edit Profile  
 
 
