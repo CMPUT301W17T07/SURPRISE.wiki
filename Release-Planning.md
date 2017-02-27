@@ -8,7 +8,7 @@ If major hiccups arise during development the functionality of project part 5 wi
 | Use Case Name | Relevant User interface | Internal Deadlines |
 | :----|:----|:----|
 1. Create Account |   1 |
-2. Add Mood |  4  |
+2. Add Mood |  4, 5  |
 3. Edit Mood  | 8|
 4. Delete Mood  | 7|
 5. View Mood Details | 3 |
