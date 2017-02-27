@@ -23,7 +23,7 @@ If major hiccups arise during development the functionality of project part 5 wi
 | Use Case Name | Relevant User interface | Internal Deadlines | Priority |
 | :----|:----|:----|:----|
 7. Filter Mood History  | 13, 14 |March 20 | High
-11. Mood Graph | 18 | April 1 | Low (Optional wow feature)
+11. Mood Graph | 18 | April 1 | Low (Optional "WOW feature")
 12. View User's Moods Map  | 16, 17 |March 25| Medium 
 13. View Followee's Moods Map  | 16, 17 | March 25| Medium
 14. Update Offline Changes  | | March 16 | High
