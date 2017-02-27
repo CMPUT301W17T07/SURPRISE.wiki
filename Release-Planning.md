@@ -24,7 +24,7 @@ Use cases to be deferred for Project Part 5:
 13. View Followee's Moods Map  
 14. Update Offline Changes  
 15. Search for Users  
-16. Show Nearby Users  
+16. CreateMoodMap  
 17. Edit Profile  
 
 
