@@ -14,7 +14,7 @@ re-read descriptions
 * 10. [Edit Profile](#edit-profile)
 * 11. [Following Page](#following-page)
 * 12. [Follower Page](#follower-page)
-* 13. [Search/Filter Options Screen](#search/filter-options-screen)
+* 13. [Search/Filter Options Screen](#searchfilter-options-screen)
 * 14. [Filter Screen](#filter-screen)
 * 15. [Search Screen](#search-screen)
 * 16. [Map Options Screen](#map-options-screen)
