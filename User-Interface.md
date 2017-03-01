@@ -1,6 +1,5 @@
 #User Interface for the Moody application
-TO-DO: Edit Mood image is missing date 
-re-read descriptions
+
 ##### Table of Contents
 * 1. [New User](#new-user)  
 * 2. [Home page](#home-page)   
