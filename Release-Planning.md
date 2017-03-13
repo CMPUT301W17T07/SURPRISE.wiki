@@ -26,14 +26,14 @@ Note: Plan to test out synching of information from offline to online during par
 #### Update (Completion of Part 4)
 
 |Use Case Name | Relevant User Interface Screens | Internal Deadlines | Completed User Stories|
-| :-----|:-----|:-----||:-----|
+| :----|:----|:----||:----|
 1. Create Account |   1 | March 4 | 03.01.01
-2. Add Mood |  4, 5  |March 4 | 01.01.01, 01.02.01, 02.01.01, 02.02.01, 02.03.01, 02.04.01
+2. Add Mood |  4, 5  |March 4 | 
 3. Edit Mood  | 8| March 10 | 01.05.01
 4. Delete Mood  | 7| March 4 | 01.06.01
 5. View Mood Details | 3 | March 6 | US 01.04.01
-6. View Mood History  | 6| March 6 | US 01.03.01, 04.01.01
-7. Filter Mood History  | 13, 14 | March 20 | 04.03.01, 04.04.01
+6. View Mood History  | 6| March 6 | US 01.03.01 04.01.01
+7. Filter Mood History  | 13, 14 | March 20 | 04.03.01 04.04.01
 15. Search for Users  | 15 | March 8 | 
 
 ##### User Stories 14/26 Completed for Project Part 4
