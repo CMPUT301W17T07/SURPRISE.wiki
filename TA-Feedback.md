@@ -17,3 +17,15 @@
 #### User Interface Mockup and Storyboard
 
 * Noted that certain elements of UI and storyboard are beyond basic scope of assignment requirements (i.e. ability to view follower and follower lists and respective counts) and are considering them as additional features only to be implemented if time permits towards the end of project part 5
+
+## Response to TA Feedback - Project Part 3
+
+Restructured UML diagram and added notes to make it more clear.
+
+Noted, comment about using Jest in more than one location, but and decided to use one ElasticController superclass that our other elastic controllers extend. Decided to have more than once elastic controller for clarity of use (i.e. one is for moods, and another is for users), after our discussion with you in the lab.
+
+Fixed unusual model controller relationship between mood/user and the elastic controller (was an error that slipped past us in Part 3).
+
+Adjusted relationship between MoodImage and Mood class to be composition. 
+
+Decided against having emoji, as an inner class and are handling the problem differently now.
