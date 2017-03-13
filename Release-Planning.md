@@ -34,7 +34,7 @@ Note: Plan to test out synching of information from offline to online during par
 5. View Mood Details | 3 | March 6 | US 01.04.01
 6. View Mood History  | 6| March 6 | US 01.03.01, 04.01.01
 7. Filter Mood History  | 13, 14 | March 20 | 04.03.01, 04.04.01
-15. Search for Users  | 15 | March 8
+15. Search for Users  | 15 | March 8| N/A
 
 ##### User Stories 14/26 Completed for Project Part 4
 
