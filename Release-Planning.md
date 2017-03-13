@@ -10,8 +10,8 @@ If major hiccups arise during development the functionality of project part 5 wi
 
 Note: Plan to test out synching of information from offline to online during part 4 and complete it early in part 5. Social situation implementation detailed in user interface screen 5 will be scaled back for project part 4 (the ability to tag users within a mood). For project part 4, we will focus on implementing the simpler social situation scenario outlined in the assignment (indicating whether the user is: alone, with someone else, in a crowd, etc.).
 
-| Use Case Name | Relevant User Interface Screens | Internal Deadlines|\n
-|:----|:----|:----|
+| Use Case Name | Relevant User Interface Screens | Internal Deadlines|
+| :----|:----|:----|
 1. Create Account |   1 | March 4
 2. Add Mood |  4, 5  |March 4
 3. Edit Mood  | 8| March 10
