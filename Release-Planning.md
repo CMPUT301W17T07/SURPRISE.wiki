@@ -42,7 +42,7 @@ Note: Plan to test out synching of information from offline to online during par
 
 #### Updated (Release Plan after Part 4)
 | Use Case Name | Relevant User Interface Screens | Internal Deadlines | Priority | User Stories to Complete|
-| :----|:----|:----|:----||:----|
+| :----|:----|:----|:----|:----|
 7. Filter Mood History  | 13, 14 | March 22 | Medium | 04.02.01, 05.04.01, 05.05.01, 05.06.01
 8. Send a Follow Request | 15|  March 20 | High | 05.01.01
 9. Accept a Follow Request | 9| March 20 | High | 05.02.01
