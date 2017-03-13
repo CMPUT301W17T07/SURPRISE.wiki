@@ -6,6 +6,8 @@ If major hiccups arise during development the functionality of project part 5 wi
 
 ##Major use cases for Project Part 4 (MARCH 13):
 
+Initial plan presented first. Completed work presented next.
+
 #### Initial Plan
 
 Note: Plan to test out synching of information from offline to online during part 4 and complete it early in part 5. Social situation implementation detailed in user interface screen 5 will be scaled back for project part 4 (the ability to tag users within a mood). For project part 4, we will focus on implementing the simpler social situation scenario outlined in the assignment (indicating whether the user is: alone, with someone else, in a crowd, etc.).
@@ -40,7 +42,7 @@ Note: Plan to test out synching of information from offline to online during par
 
 ##Use cases to be deferred for Project Part 5 (APRIL 3):
 
-#### Updated (Release Plan after Part 4)
+##### Updated (Release plan for part 5 updated after completion of project part 4)
 
 | Use Case Name | Relevant User Interface Screens | Internal Deadlines | Priority | User Stories to Complete|
 | :----|:----|:----|:----|:----|
