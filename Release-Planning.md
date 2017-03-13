@@ -25,8 +25,8 @@ Note: Plan to test out synching of information from offline to online during par
 
 #### Update (Completion of Part 4)
 
-|Use Case Name | Relevant User Interface Screens | Internal Deadlines | Completed User Stories |\n
-|:----|:----|:----||:----|
+|Use Case Name | Relevant User Interface Screens | Internal Deadlines | Completed User Stories|
+| :----|:----|:----||:----|
 1. Create Account |   1 | March 4 | 03.01.01
 2. Add Mood |  4, 5  |March 4 | 01.01.01, 01.02.01, 02.01.01, 02.02.01, 02.03.01, 02.04.01
 3. Edit Mood  | 8| March 10 | 01.05.01
@@ -41,8 +41,8 @@ Note: Plan to test out synching of information from offline to online during par
 ##Use cases to be deferred for Project Part 5 (APRIL 3):
 
 #### Updated (Release Plan after Part 4)
-| Use Case Name | Relevant User Interface Screens | Internal Deadlines | Priority | User Stories to Complete |
-|:----|:----|:----|:----||:----|
+| Use Case Name | Relevant User Interface Screens | Internal Deadlines | Priority | User Stories to Complete|
+| :----|:----|:----|:----||:----|
 7. Filter Mood History  | 13, 14 | March 22 | Medium | 04.02.01, 05.04.01, 05.05.01, 05.06.01
 8. Send a Follow Request | 15|  March 20 | High | 05.01.01
 9. Accept a Follow Request | 9| March 20 | High | 05.02.01
