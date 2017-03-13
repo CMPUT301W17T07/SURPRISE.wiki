@@ -36,11 +36,12 @@ Note: Plan to test out synching of information from offline to online during par
 7. Filter Mood History  | 13, 14 | March 20 | 04.03.01, 04.04.01
 15. Search for Users  | 15 | March 8| N/A
 
-##### User Stories 14/26 Completed for Project Part 4
+##### User Stories: 14/26 Completed for Project Part 4
 
 ##Use cases to be deferred for Project Part 5 (APRIL 3):
 
 #### Updated (Release Plan after Part 4)
+
 | Use Case Name | Relevant User Interface Screens | Internal Deadlines | Priority | User Stories to Complete|
 | :----|:----|:----|:----|:----|
 7. Filter Mood History  | 13, 14 | March 22 | Medium | 04.02.01, 05.04.01, 05.05.01, 05.06.01
