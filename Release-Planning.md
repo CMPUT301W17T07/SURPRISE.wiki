@@ -14,16 +14,16 @@ Note: Plan to test out synching of information from offline to online during par
 
 | Use Case Name | Relevant User Interface Screens | Internal Deadlines|
 | :----|:----|:----|
-1. Create Account |   1 | March 4 |
-2. Add Mood |  4, 5  |March 4 |
-3. Edit Mood  | 8| March 10 |
-4. Delete Mood  | 7| March 4 |
-5. View Mood Details | 3 | March 6 |
-6. View Mood History  | 6| March 6 |
-8. Send a Follow Request | 15|  March 10 |
-9. Accept a Follow Request | 9| March 10 |
-10. View Followee's Moods | 2  | March 10 |
-15. Search for Users  | 15 | March 8 |
+1. Create Account |   1 | March 4 
+2. Add Mood |  4, 5  |March 4 
+3. Edit Mood  | 8| March 10 
+4. Delete Mood  | 7| March 4 
+5. View Mood Details | 3 | March 6 
+6. View Mood History  | 6| March 6 
+8. Send a Follow Request | 15|  March 10 
+9. Accept a Follow Request | 9| March 10 
+10. View Followee's Moods | 2  | March 10 
+15. Search for Users  | 15 | March 8 
 
 #### Update (Completion of Part 4)
 
