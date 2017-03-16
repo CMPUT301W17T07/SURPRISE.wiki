@@ -1,4 +1,4 @@
-#User Interface for the Moody application
+# User Interface for the Moody application
 
 ##### Table of Contents
 * 1. [New User](#new-user)  
