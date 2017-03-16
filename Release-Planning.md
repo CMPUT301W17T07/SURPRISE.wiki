@@ -46,14 +46,14 @@ Note: Plan to test out synching of information from offline to online during par
 
 | Use Case Name | Relevant User Interface Screens | Internal Deadlines | Priority | User Stories to Complete|
 | :----|:----|:----|:----|:----|
-7. Filter Mood History  | 13, 14 | March 22 | Medium | 04.02.01, 05.04.01, 05.05.01, 05.06.01
-8. Send a Follow Request | 15|  March 20 | High | 05.01.01
-9. Accept a Follow Request | 9| March 20 | High | 05.02.01
-10. View Followee's Moods | 2  | March 20 | High | 05.03.01
-11. Mood Graph | 18 | April 1 | Low (Optional "WOW feature") | 
-12. View User's Moods Map  | 16, 17 |March 25| Medium | 06.01.01, 06.02.01
-13. View Followee's Moods Map  | 16, 17 | March 25| Medium |06.03.01
-14. Update Offline Changes  | | March 16 | High | 07.01.01
-16. CreateNearbyMoodMap   | 16, 17 | March 25 |Medium | 06.04.01
-17. Edit Profile  | 10 | April 1 | Low (optional feature) | 
-Additional UI Screens and Features (i.e. follower screen, following screen, social situation etc.) | 11, 12 | April 1| Low (optional feature) |  
+|7. Filter Mood History  | 13, 14 | March 22 | Medium | 04.02.01, 05.04.01, 05.05.01, 05.06.01
+|8. Send a Follow Request | 15|  March 20 | High | 05.01.01
+|9. Accept a Follow Request | 9| March 20 | High | 05.02.01
+|10. View Followee's Moods | 2  | March 20 | High | 05.03.01
+|11. Mood Graph | 18 | April 1 | Low (Optional "WOW feature") | 
+|12. View User's Moods Map  | 16, 17 |March 25| Medium | 06.01.01, 06.02.01
+|13. View Followee's Moods Map  | 16, 17 | March 25| Medium |06.03.01
+|14. Update Offline Changes  | | March 16 | High | 07.01.01
+|16. CreateNearbyMoodMap   | 16, 17 | March 25 |Medium | 06.04.01
+|17. Edit Profile  | 10 | April 1 | Low (optional feature) | 
+|Additional UI Screens and Features (i.e. follower screen, following screen, social situation etc.) | 11, 12 | April 1| Low (optional feature) |  
