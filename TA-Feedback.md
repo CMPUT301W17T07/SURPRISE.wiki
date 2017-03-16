@@ -1,6 +1,6 @@
 ## Response to TA Feedback - Project Part 2
 
-####Requirements Specification:
+#### Requirements Specification:
 
 * fixed center alignment of use cases
 * more explicitly addressed the size constraint of images in the use cases
