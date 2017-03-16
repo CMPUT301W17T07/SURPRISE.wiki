@@ -40,7 +40,7 @@ Note: Plan to test out synching of information from offline to online during par
 
 ##### User Stories: 14/26 Completed for Project Part 4
 
-##Use cases to be deferred for Project Part 5 (APRIL 3):
+## Use cases to be deferred for Project Part 5 (APRIL 3):
 
 ##### Updated (Release plan for part 5 updated after completion of project part 4)
 
