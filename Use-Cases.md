@@ -23,6 +23,7 @@
 
 
 #1. CreateAccount
+
 | Use Case Name | CreateAccount |
 | :----|:----|
 | Participating Actors | User
