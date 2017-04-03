@@ -91,9 +91,9 @@ We completed all required user stories for our Moody application, but there is s
 * Profile pictures (allow users to select profile pictures, and have them displayed on their profile and to their followers)
 * Viewing other user's profile pages
 * Viewing User's Follower & Following Lists (nearly had implementation for all of this, but ran out of time to display to effectively display this data in the application)
-* Restructure the way we handle calls to the server (Ideally, we'd like to minimize calls to the server ,when in online mode, having the application make fewer calls, and instead operate offline more)
+* Restructure the way we handle calls to the server (Ideally, we'd like to minimize calls to the server when in online mode. Having the application make fewer calls to the server, and use offline storage more effectively)
 * Allow the user to initiate calls to the server by scrolling up on timeline page 
-* Have loading animations for server calls
+* Have loading animations for server calls (loading wheel that is seen on many other applications)
 
 
 

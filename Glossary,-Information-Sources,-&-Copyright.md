@@ -1,3 +1,98 @@
+## **Citation:**
+1. Spinner dropdown logic, use it to show the drop down menu
+
+ Link: http://stackoverflow.com/questions/13377361/how-to-create-a-drop-down-list
+
+ Author: Nicolas Tyler, 2013/07/15 8:47
+
+ Taken by Xin Huang 2017/03/10
+
+2. Knowledge and logic of onActivityResult, use this for open the camera or open the gallery
+
+ Link: http://blog.csdn.net/AndroidStudioo/article/details/52077597
+
+ Author: AndroidStudio 2016/07/31 11:15
+
+ Taken by Xin Huang 2017/03/04 15:30
+
+3. DateTimePicker, use it to show the dateTImePicker when user wants to edit date
+
+ Link: http://blog.csdn.net/hzflogo/article/details/62423240
+
+ Author: hzflogo 2017/03/16 14:58
+
+ Taken by Xin Huang 2017/03/29 21:42
+
+4. Compression of image, use it when the photo size is bigger than 65535, we compress it first and then post it
+
+ Link: http://blog.csdn.net/harryweasley/article/details/51955467
+
+ Author: HarryWeasley 2016/07/20 15:26
+
+ Taken by Xin Huang 2017/03/04 18:45
+
+5. ElasticController superclass for the other Elastic Controller objects in our application.
+Structure of class is based on what we learned in theLonelyTwitter application from our CMPUT
+301 lab. Initial forking of LonelyTwitter is from:
+
+ Link: https://github.com/joshua2ua/lonelyTwitter
+
+ Author: Joshua Charles Campbell
+
+ Taken by: Michael Simion 2017/03/03
+
+6. Knowledge of how to return a boolean value while using async task is from:
+
+ Link: http://stackoverflow.com/questions/33616123/asynctask-doinbackgroundstring-clashes-with-doinbackgroundparams
+
+ Author: prashant 2015/11/09 19:01
+
+ Taken by: Michael Simion 2017/03/5
+
+7. Logic for encoding of image string was based upon, use it when we push bitmap to server
+
+ Link: http://stackoverflow.com/questions/12796579/how-to-send-image-bitmap-to-server-in-android-with-multipart-form-data-json
+
+ Author: Carnal 2012/10/09 9:20
+
+ Taken by: Michael Simion 2017/03/10
+
+8. Logic for change Date format to String format, use it in Mood adapter
+
+ Link: http://stackoverflow.com/questions/5683728/convert-java-util-date-to-string
+
+ Author: Charlie Salts  2011/04/16 1:02
+
+ Taken by Michael Simion 2017/03/23 
+
+9. Implementation of part of this class was partially inspired by the Android developer's web page on ListView Scrolling Smoothly:
+
+ Link: https://developer.android.com/training/improving-layouts/smooth-scrolling.html#AsyncTask
+
+ Author: google developer page
+
+ Taken By: Qi Pang 2017/03/10
+
+10. Logic for for constructing TimelineAdapter
+
+ Link: https://github.com/codepath/android_guides/wiki/Using-an-ArrayAdapter-with-ListView
+
+ Author: Ingo Krotzky 2016/10/30
+
+ Taken by: Michael Simion 2017/03/07
+
+11. Idea for MoodViewHolder implementation stuff is based on
+
+ Link: https://developer.android.com/training/improving-layouts/smooth-scrolling.html#AsyncTask
+
+ Author: google developer page
+
+ Taken by: Qi Pang 2017/03/10
+# 
+
+
+
+
 **Glossary for Moody app:**
 * **User**: A person who uses the Moody application.   
 * **Mood**: A state or quality of feeling at a particular time[1]. The Moody application defines a mood as an item a user can post. A mood must contain a feeling and a date, and it also can optionally contain a photo, a message, a location, or a "social situation".
@@ -22,8 +117,8 @@
 *  **Emoji**: A small digital picture or pictorial symbol that represents a thing, feeling, concept, etc[1]. The Moody application uses an emoji to convey one of the seven possible "feelings" that are available for moods.  
 *  **Filter**: A method of narrowing down the moods displayed on the homepage, profile, or map based on feeling, date, or location.
 *  **Map**: A graphical depiction of the locations of the posted Moods.
-*  **Mood Graph**: A graphical depiction of a user's moods from the most recent week based on a user's "mood score"
-*  **Mood Score**: The value attributed to a specific feeling in a user's mood that is used to generate mood graph. (i.e. happy = +1; sad = -1)
+*  **Achievements**: Notifications/rewards that are given to the player in response to specific actions
+*  **Mood Score**: The sum value of all of a user's achievements
 
 **Glossary Sources:** 
 * [1]Dictionary.com

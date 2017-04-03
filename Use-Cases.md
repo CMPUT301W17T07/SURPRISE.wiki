@@ -9,7 +9,7 @@
 * [8. Send A Follow Request](#8-send-a-follow-request)
 * [9. Accept A Follow Request](#9-accept-a-follow-request)
 * [10. View Followee’s Moods](#10-view-followees-moods)
-* [11. Mood Graph](#11-mood-graph)
+* [11. Achievements](#11-achievements)
 * [12. View User's Moods Map](#12-view-users-moods-map)
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
 * [14. Update Offline Changes](#14-view-everyones-mood-map)
@@ -22,22 +22,23 @@
 -----------------------------------------------------------------------
 
 
-#1. CreateAccount
+# 1. CreateAccount
+
 | Use Case Name | CreateAccount |
 | :----|:----|
-| Participating Actors | User|
-| Goal | Create a new account (name and profile image for user)|
-| Trigger | When user open the app the first time |
-|Precondition|No current user account made|
-|Postcondition|Get a new account|
-|Qualities|System responds in under 1s for create account|
-|Constraints|Must have a user name|
-|Exceptions|Can’t use taken usernames (must be unique to the database) <br/> 1.System displays an error <br/> 2.system returns to create account page|				
-|Includes| N/A |
-|Extends|N/A|
-|Related Artifacts|N/A|
-|Notes||
-|Open Issues||
+| Participating Actors | User
+| Goal | Create a new account (name and profile image for user)
+| Trigger | When user open the app the first time 
+|Precondition| No current user account made
+|Postcondition| Get a new account
+|Qualities|System responds in under 1s for create account
+|Constraints|Must have a user name
+|Exceptions|Can’t use taken usernames (must be unique to the database) <br/> 1.System displays an error <br/> 2.system returns to create account page				
+|Includes| N/A 
+|Extends|N/A
+|Related Artifacts|N/A
+|Notes|
+|Open Issues|
 
 |Basic Flow |User Intention|System Responsibility|
 | :----|:----|:----|
@@ -49,7 +50,8 @@
 -----------------------------------------------------------------------
 
 
-#2. AddMood
+# 2. AddMood
+
 | Use Case Name | AddMood |
 | :----|:----|
 | Participating Actors | User |
@@ -75,7 +77,8 @@
 
 -----------------------------------------------------------------------
 
-#3. EditMood
+# 3. EditMood
+
 | Use Case Name | EditMood |
 | :----|:----|
 | Participating Actors | User |
@@ -101,7 +104,8 @@
 
 -----------------------------------------------------------------------
 
-#4. DeleteMood
+# 4. DeleteMood
+
 |Use Case Name         |  DeleteMood       |
 |:--------------------|:-------|
 |Participating Actors  |       User  |
@@ -126,7 +130,8 @@
 
 -----------------------------------------------------------------------
 
-#5. ViewMoodDetails
+# 5. ViewMoodDetails
+
 |Use Case Name         |View Mood Details|
 |:--------------------|:-------|
 |Participating Actors  |User         |
@@ -150,7 +155,8 @@
 
 -----------------------------------------------------------------------
 
-#6. View Mood History
+# 6. View Mood History
+
 |Use Case Name         |    View Mood History     |
 |:--------------------|:-------|
 |Participating Actors  |  User       |
@@ -176,7 +182,8 @@
 
 -----------------------------------------------------------------------
 
-#7. Filter Mood History
+# 7. Filter Mood History
+
 |Use Case Name         | Filter Mood History        |
 |:--------------------|:-------|
 |Participating Actors  | User        |
@@ -201,7 +208,8 @@
 
 -----------------------------------------------------------------------
 
-#8. Send A Follow Request
+# 8. Send A Follow Request
+
 |Use Case Name         | Send A Follow Request        |
 |:--------------------|:-------|
 |Participating Actors  | User        |
@@ -227,7 +235,8 @@
 
 -----------------------------------------------------------------------
 
-#9. Accept A Follow Request
+# 9. Accept A Follow Request
+
 |Use Case Name         | Accept A Follow Request        |
 |:--------------------|:-------|
 |Participating Actors  | User        |
@@ -253,7 +262,8 @@
 
 -----------------------------------------------------------------------
 
-#10. View Followee’s Moods
+# 10. View Followee’s Moods
+
 |Use Case Name         |View Followee’s Moods|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -278,32 +288,34 @@
 
 -----------------------------------------------------------------------
 
-#11. Mood Graph
-|Use Case Name         |Mood Graph|
+# 11. Achievements
+
+|Use Case Name         |Achievements|
 |:--------------------|:-------|
 |Participating Actors  |User|
-|Goal                  |Show user’s most recent week of moods on a graph (line chart)|
-|Trigger               |Users wants to view their moods from the most recent week on a graph|
-|Precondition          |User has moods from most recent week to display|
-|Postcondition         |Show user’s weekly moods on a graph|
-|Qualities             |System responds in under 1s for generate the graph|
-|Constraints           |1. Can connect to internet|
-|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet|				
+|Goal                  |Show user's received achievements and score|
+|Trigger               |User wants to check their achievements received and total score from using the app|
+|Precondition          |User has app installed and is registered to use it|
+|Postcondition         |Show user’s achievements and total score|
+|Qualities             |System shows all achievements, small description and overall score|
+|Constraints           |1. User has account created|
+|Exceptions            |N/A|				
 |Includes              |      CreateAccount   |
 |Extends               |         |
 |Related Artifacts     |         |
-|Notes                 | Graph generates the average "mood score" for a user's moods in the most recent week. The mood score is calculated by averaging the mood values of feeling (for example: Happy:1, Sad: -1) <br/> Generate the graph based on score for each day in this week, and then connects points in a line graph       |
+|Notes                 | Achievements are rewarded to a user in response to specific actions (i.e. posting a specific number of a certain type of moods). They can be displayed to the user, and contribute to a user's overall achievement score value|
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------|:------------|:-------------------|
-|          |User want to view their weekly mood on a graph|                     |
+|          |User wants to see all achievements received|                     |
 |          |              |System Check the event|
-|          || System generates user’s mood graph and displays it                     |
+|          || System generates user’s achievements and displays it                     |
 
 -----------------------------------------------------------------------
 
-#12. View User's Moods Map
+# 12. View User's Moods Map
+
 |Use Case Name         |View User's Moods Map|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -329,7 +341,8 @@
 
 -----------------------------------------------------------------------
 
-#13. View Followee’s Moods Map
+# 13. View Followee’s Moods Map
+
 |Use Case Name         |View Followee’s Moods Map|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -355,7 +368,8 @@
 
 -----------------------------------------------------------------------
 
-#14. Update Offline Changes
+# 14. Update Offline Changes
+
 |Use Case Name         |Update Offline Changes|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -382,7 +396,8 @@
 
 -----------------------------------------------------------------------
 
-#15. Search For Users
+# 15. Search For Users
+
 |Use Case Name         |Search For Users|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -407,7 +422,8 @@
 
 -----------------------------------------------------------------------
 
-#16. CreateNearbyMoodMap
+# 16. CreateNearbyMoodMap
+
 |Use Case Name         |CreateMoodMap|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -432,7 +448,8 @@
 
 -----------------------------------------------------------------------
 
-#17. Edit Profile
+# 17. Edit Profile
+
 |Use Case Name         |Edit Profile|
 |:--------------------|:-------|
 |Participating Actors  |User|

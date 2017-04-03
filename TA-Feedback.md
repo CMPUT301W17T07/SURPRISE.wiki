@@ -29,3 +29,13 @@ Fixed unusual model controller relationship between mood/user and the elastic co
 Adjusted relationship between MoodImage and Mood class to be composition. 
 
 Decided against having emoji, as an inner class and are handling the problem differently now.
+
+## Response to TA Feedback - Project Part 4
+
+* Fixed table marking for use cases page.
+* Updated UML class diagram to reflect the code.
+* Added more comprehensive javadocs for our application
+
+
+
+
