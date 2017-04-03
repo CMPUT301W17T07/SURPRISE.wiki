@@ -125,8 +125,3 @@ The map options screen allows the user to filter moods similarly to the filter i
 
 The map screen displays results that were configured in the map options screen. It displays moods posted by users in the Moody application over a map of the user's current location within 5km.
 
-## Mood Graph
-
-[[images/19.1-moodGraph.png]]
-
-The mood graph is our "wow feature" for the Moody application. The mood graph screen displays a graph generated based on a user's "mood scores" from the past week. It indicates whether a user has been "feeling good" or "feeling bad" in the past week. 
