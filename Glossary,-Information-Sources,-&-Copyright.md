@@ -1,9 +1,9 @@
 Citation:
 
 1. Spinner dropdown logic, use it to show the drop down menu
- Link: http://stackoverflow.com/questions/13377361/how-to-create-a-drop-down-list
- Author: Nicolas Tyler, 2013/07/15 8:47
- Taken by Xin Huang 2017/03/10
+ *Link: http://stackoverflow.com/questions/13377361/how-to-create-a-drop-down-list
+ *Author: Nicolas Tyler, 2013/07/15 8:47
+ *Taken by Xin Huang 2017/03/10
 
 2. Knowledge and logic of onActivityResult,  use this for open the camera or open the gallery
  Link: http://blog.csdn.net/AndroidStudioo/article/details/52077597
