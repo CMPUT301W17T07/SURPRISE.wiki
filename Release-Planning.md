@@ -1,15 +1,17 @@
 ## Release Plan
 
 ##### Table of Contents
-* 1. [ Major use cases for Project Part 4 (MARCH 13)](#major-use-cases-for-project-part-4-(march-13))  
-* 2. [Home page](#home-page)   
-* 3. [View a mood](#view-a-mood)
+* [ Major use cases for Project Part 4](#major-use-cases-for-project-part-4)  
+* [Home page](#home-page)   
+* [View a mood](#view-a-mood)
 
 This is our tentative release plan for the Moody application. We have divided up the use cases we devised for our application, and assigned them to either project part 4 or 5 based on their value to the core functionality. The use cases and user interface screens are numbered accordingly to how they are listed on the use cases/user interface pages.
 
 If major hiccups arise during development the functionality of project part 5 will be scaled back to focus exclusively on the requirements explicitly requested for the assignment.
 
-## Major use cases for Project Part 4 (MARCH 13)
+## Major use cases for Project Part 4 
+
+(MARCH 13)
 
 Initial plan presented first. Completed work presented next.
 
