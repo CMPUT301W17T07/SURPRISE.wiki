@@ -47,7 +47,7 @@ Note: Plan to test out synching of information from offline to online during par
 ##### User Stories: 14/26 Completed for Project Part 4
 
 ## Use cases to be deferred for Project Part 5
-APRIL 3-
+APRIL 3 -
 
 ##### Updated (Release plan for part 5 updated after completion of project part 4)
 
@@ -83,3 +83,11 @@ APRIL 3-
 |Additional UI Screens and Features (i.e. follower screen, following screen, social situation etc.) | 11, 12 | 
 
 ##### User Stories: 26/26 Completed for Project Part 4
+
+##### Future Work
+
+We completed all required user stories for our Moody application, but there is still a number of features that we would like to implement. In this section, we will discuss the future work that we would have liked to have accomplished had time permitted us to do so. 
+
+* Profile pictures
+* /t allow users to select profile pictures, and have them displayed on their profile and to their followers
+
