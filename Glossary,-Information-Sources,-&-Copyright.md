@@ -1,7 +1,6 @@
 Citation:
 
 1. Spinner dropdown logic, use it to show the drop down menu
-
  Link: http://stackoverflow.com/questions/13377361/how-to-create-a-drop-down-list
  Author: Nicolas Tyler, 2013/07/15 8:47
  Taken by Xin Huang 2017/03/10
