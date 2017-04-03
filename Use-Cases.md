@@ -50,7 +50,7 @@
 -----------------------------------------------------------------------
 
 
-#2. AddMood
+# 2. AddMood
 
 | Use Case Name | AddMood |
 | :----|:----|
@@ -77,7 +77,7 @@
 
 -----------------------------------------------------------------------
 
-#3. EditMood
+# 3. EditMood
 
 | Use Case Name | EditMood |
 | :----|:----|
@@ -104,7 +104,7 @@
 
 -----------------------------------------------------------------------
 
-#4. DeleteMood
+# 4. DeleteMood
 
 |Use Case Name         |  DeleteMood       |
 |:--------------------|:-------|
@@ -130,7 +130,7 @@
 
 -----------------------------------------------------------------------
 
-#5. ViewMoodDetails
+# 5. ViewMoodDetails
 
 |Use Case Name         |View Mood Details|
 |:--------------------|:-------|
@@ -155,7 +155,7 @@
 
 -----------------------------------------------------------------------
 
-#6. View Mood History
+# 6. View Mood History
 
 |Use Case Name         |    View Mood History     |
 |:--------------------|:-------|
@@ -182,7 +182,7 @@
 
 -----------------------------------------------------------------------
 
-#7. Filter Mood History
+# 7. Filter Mood History
 
 |Use Case Name         | Filter Mood History        |
 |:--------------------|:-------|
@@ -208,7 +208,7 @@
 
 -----------------------------------------------------------------------
 
-#8. Send A Follow Request
+# 8. Send A Follow Request
 
 |Use Case Name         | Send A Follow Request        |
 |:--------------------|:-------|
@@ -235,7 +235,7 @@
 
 -----------------------------------------------------------------------
 
-#9. Accept A Follow Request
+# 9. Accept A Follow Request
 
 |Use Case Name         | Accept A Follow Request        |
 |:--------------------|:-------|
@@ -262,7 +262,7 @@
 
 -----------------------------------------------------------------------
 
-#10. View Followee’s Moods
+# 10. View Followee’s Moods
 
 |Use Case Name         |View Followee’s Moods|
 |:--------------------|:-------|
@@ -288,7 +288,7 @@
 
 -----------------------------------------------------------------------
 
-#11. Mood Graph
+# 11. Mood Graph
 
 |Use Case Name         |Mood Graph|
 |:--------------------|:-------|
@@ -314,7 +314,7 @@
 
 -----------------------------------------------------------------------
 
-#12. View User's Moods Map
+# 12. View User's Moods Map
 
 |Use Case Name         |View User's Moods Map|
 |:--------------------|:-------|
@@ -341,7 +341,7 @@
 
 -----------------------------------------------------------------------
 
-#13. View Followee’s Moods Map
+# 13. View Followee’s Moods Map
 
 |Use Case Name         |View Followee’s Moods Map|
 |:--------------------|:-------|
@@ -368,7 +368,7 @@
 
 -----------------------------------------------------------------------
 
-#14. Update Offline Changes
+# 14. Update Offline Changes
 
 |Use Case Name         |Update Offline Changes|
 |:--------------------|:-------|
@@ -396,7 +396,7 @@
 
 -----------------------------------------------------------------------
 
-#15. Search For Users
+# 15. Search For Users
 
 |Use Case Name         |Search For Users|
 |:--------------------|:-------|
@@ -422,7 +422,7 @@
 
 -----------------------------------------------------------------------
 
-#16. CreateNearbyMoodMap
+# 16. CreateNearbyMoodMap
 
 |Use Case Name         |CreateMoodMap|
 |:--------------------|:-------|
@@ -448,7 +448,7 @@
 
 -----------------------------------------------------------------------
 
-#17. Edit Profile
+# 17. Edit Profile
 
 |Use Case Name         |Edit Profile|
 |:--------------------|:-------|
