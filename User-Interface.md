@@ -125,3 +125,9 @@ The map options screen allows the user to filter moods similarly to the filter i
 
 The map screen displays results that were configured in the map options screen. It displays moods posted by users in the Moody application over a map of the user's current location within 5km.
 
+## Achievements 
+
+[[images/wowFactor.png]]
+
+This is our wow factor for project part 5. Users can get achievements by performing various tasks throughout the app and they can then go to the achievements page to view all of the ones that they have received along with a small description for them. Also associated with each achievement is a score so a overall score is also shown for each user.
+
