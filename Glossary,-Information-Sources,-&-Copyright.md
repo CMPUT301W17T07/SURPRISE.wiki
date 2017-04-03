@@ -1,4 +1,4 @@
-**Citation:
+*Citation:
 1. Spinner dropdown logic, use it to show the drop down menu
 
  Link: http://stackoverflow.com/questions/13377361/how-to-create-a-drop-down-list
