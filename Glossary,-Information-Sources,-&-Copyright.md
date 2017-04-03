@@ -136,6 +136,10 @@ Structure of class is based on what we learned in theLonelyTwitter application f
 *  **Achievements**: Notifications/rewards that are given to the player in response to specific actions
 *  **Mood Score**: The sum value of all of a user's achievements
 
+
+***
+
+
 **Glossary Sources:** 
 * [1]Dictionary.com
 * [2]https://en.oxforddictionaries.com/
@@ -147,6 +151,10 @@ Our app is modeled after the well known social media app Twitter in terms of bas
 
 * https://twitter.com/
 * https://www.instagram.com/
+
+
+***
+
 
 **License:**  
 
