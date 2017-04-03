@@ -4,4 +4,4 @@ This is the wiki our team has constructed for the Moody application, as part of 
 
 Here's our video for the project:
 
-https://youtu.be/UxnC7A_WnXM
+[Moody demo video](https://youtu.be/UxnC7A_WnXM)
