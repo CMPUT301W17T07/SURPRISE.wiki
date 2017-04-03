@@ -9,7 +9,7 @@
 * [8. Send A Follow Request](#8-send-a-follow-request)
 * [9. Accept A Follow Request](#9-accept-a-follow-request)
 * [10. View Followee’s Moods](#10-view-followees-moods)
-* [11. Mood Graph](#11-mood-graph)
+* [11. Achievements](#11-achievements)
 * [12. View User's Moods Map](#12-view-users-moods-map)
 * [13. View Followee’s Moods Map](#13-view-followees-moods-map)
 * [14. Update Offline Changes](#14-view-everyones-mood-map)
@@ -288,29 +288,29 @@
 
 -----------------------------------------------------------------------
 
-# 11. Mood Graph
+# 11. Achievements
 
-|Use Case Name         |Mood Graph|
+|Use Case Name         |Achievements|
 |:--------------------|:-------|
 |Participating Actors  |User|
-|Goal                  |Show user’s most recent week of moods on a graph (line chart)|
-|Trigger               |Users wants to view their moods from the most recent week on a graph|
-|Precondition          |User has moods from most recent week to display|
-|Postcondition         |Show user’s weekly moods on a graph|
-|Qualities             |System responds in under 1s for generate the graph|
-|Constraints           |1. Can connect to internet|
-|Exceptions            |Can’t connect to internet <br/> 1.system displays an error (can’t connect internet) <br/> 2.asking user to check internet|				
+|Goal                  |Show user's received achievements and score|
+|Trigger               |User wants to check their achievements received and total score from using the app|
+|Precondition          |User has app installed and is registered to use it|
+|Postcondition         |Show user’s achievements and total score|
+|Qualities             |System shows all achievements, small description and overall score|
+|Constraints           |1. User has account created|
+|Exceptions            |N/A|				
 |Includes              |      CreateAccount   |
 |Extends               |         |
 |Related Artifacts     |         |
-|Notes                 | Graph generates the average "mood score" for a user's moods in the most recent week. The mood score is calculated by averaging the mood values of feeling (for example: Happy:1, Sad: -1) <br/> Generate the graph based on score for each day in this week, and then connects points in a line graph       |
+|Notes                 | Achievements are rewarded to a user in response to specific actions (i.e. posting a specific number of a certain type of moods). They can be displayed to the user, and contribute to a user's overall achievement score value|
 |Open Issues           |         |
 
 |Basic Flow|User Intention|System Responsibility|
 |:--------|:------------|:-------------------|
-|          |User want to view their weekly mood on a graph|                     |
+|          |User wants to see all achievements received|                     |
 |          |              |System Check the event|
-|          || System generates user’s mood graph and displays it                     |
+|          || System generates user’s achievements and displays it                     |
 
 -----------------------------------------------------------------------
 
