@@ -78,6 +78,7 @@
 -----------------------------------------------------------------------
 
 #3. EditMood
+
 | Use Case Name | EditMood |
 | :----|:----|
 | Participating Actors | User |
@@ -104,6 +105,7 @@
 -----------------------------------------------------------------------
 
 #4. DeleteMood
+
 |Use Case Name         |  DeleteMood       |
 |:--------------------|:-------|
 |Participating Actors  |       User  |
@@ -129,6 +131,7 @@
 -----------------------------------------------------------------------
 
 #5. ViewMoodDetails
+
 |Use Case Name         |View Mood Details|
 |:--------------------|:-------|
 |Participating Actors  |User         |
@@ -153,6 +156,7 @@
 -----------------------------------------------------------------------
 
 #6. View Mood History
+
 |Use Case Name         |    View Mood History     |
 |:--------------------|:-------|
 |Participating Actors  |  User       |
@@ -179,6 +183,7 @@
 -----------------------------------------------------------------------
 
 #7. Filter Mood History
+
 |Use Case Name         | Filter Mood History        |
 |:--------------------|:-------|
 |Participating Actors  | User        |
@@ -204,6 +209,7 @@
 -----------------------------------------------------------------------
 
 #8. Send A Follow Request
+
 |Use Case Name         | Send A Follow Request        |
 |:--------------------|:-------|
 |Participating Actors  | User        |
@@ -230,6 +236,7 @@
 -----------------------------------------------------------------------
 
 #9. Accept A Follow Request
+
 |Use Case Name         | Accept A Follow Request        |
 |:--------------------|:-------|
 |Participating Actors  | User        |
@@ -256,6 +263,7 @@
 -----------------------------------------------------------------------
 
 #10. View Followee’s Moods
+
 |Use Case Name         |View Followee’s Moods|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -281,6 +289,7 @@
 -----------------------------------------------------------------------
 
 #11. Mood Graph
+
 |Use Case Name         |Mood Graph|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -306,6 +315,7 @@
 -----------------------------------------------------------------------
 
 #12. View User's Moods Map
+
 |Use Case Name         |View User's Moods Map|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -332,6 +342,7 @@
 -----------------------------------------------------------------------
 
 #13. View Followee’s Moods Map
+
 |Use Case Name         |View Followee’s Moods Map|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -358,6 +369,7 @@
 -----------------------------------------------------------------------
 
 #14. Update Offline Changes
+
 |Use Case Name         |Update Offline Changes|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -385,6 +397,7 @@
 -----------------------------------------------------------------------
 
 #15. Search For Users
+
 |Use Case Name         |Search For Users|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -410,6 +423,7 @@
 -----------------------------------------------------------------------
 
 #16. CreateNearbyMoodMap
+
 |Use Case Name         |CreateMoodMap|
 |:--------------------|:-------|
 |Participating Actors  |User|
@@ -435,6 +449,7 @@
 -----------------------------------------------------------------------
 
 #17. Edit Profile
+
 |Use Case Name         |Edit Profile|
 |:--------------------|:-------|
 |Participating Actors  |User|
