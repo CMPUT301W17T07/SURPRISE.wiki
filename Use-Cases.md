@@ -51,6 +51,7 @@
 
 
 #2. AddMood
+
 | Use Case Name | AddMood |
 | :----|:----|
 | Participating Actors | User |
