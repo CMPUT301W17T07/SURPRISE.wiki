@@ -1,4 +1,9 @@
-## **Citation:**
+Our citations, information sources, glossary, and license:
+
+## **Citations:**
+
+This a breakdown of the citations/references we used in our application
+
 1. Spinner dropdown logic, use it to show the drop down menu
 
  Link: http://stackoverflow.com/questions/13377361/how-to-create-a-drop-down-list
@@ -97,7 +102,9 @@ Structure of class is based on what we learned in theLonelyTwitter application f
  
  Taken by: Nick Anic 2017/2/12
 
-# 
+
+***
+
 
 
 
