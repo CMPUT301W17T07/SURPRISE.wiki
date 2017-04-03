@@ -32,7 +32,8 @@
 |Postcondition|Get a new account|
 |Qualities|System responds in under 1s for create account|
 |Constraints|Must have a user name|
-|Exceptions|Can’t use taken usernames (must be unique to the database) <br/> 1.System displays an error <br/> 2.system |returns to create account page|				
+|Exceptions|Can’t use taken usernames (must be unique to the database) <br/> 1.System displays an error <br/> 2.system 
+ returns to create account page|				
 |Includes| N/A |
 |Extends|N/A|
 |Related Artifacts|N/A|
