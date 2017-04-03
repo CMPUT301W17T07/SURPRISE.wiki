@@ -22,8 +22,8 @@
 *  **Emoji**: A small digital picture or pictorial symbol that represents a thing, feeling, concept, etc[1]. The Moody application uses an emoji to convey one of the seven possible "feelings" that are available for moods.  
 *  **Filter**: A method of narrowing down the moods displayed on the homepage, profile, or map based on feeling, date, or location.
 *  **Map**: A graphical depiction of the locations of the posted Moods.
-*  **Mood Graph**: A graphical depiction of a user's moods from the most recent week based on a user's "mood score"
-*  **Mood Score**: The value attributed to a specific feeling in a user's mood that is used to generate mood graph. (i.e. happy = +1; sad = -1)
+*  **Achievements**: Notifications/rewards that are given to the player in response to specific actions
+*  **Mood Score**: The sum value of all of a user's achievements
 
 **Glossary Sources:** 
 * [1]Dictionary.com
