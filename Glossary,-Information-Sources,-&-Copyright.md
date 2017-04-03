@@ -91,6 +91,8 @@ Structure of class is based on what we learned in theLonelyTwitter application f
  Taken by: Qi Pang 2017/03/10
 
 
+
+
 **Glossary for Moody app:**
 * **User**: A person who uses the Moody application.   
 * **Mood**: A state or quality of feeling at a particular time[1]. The Moody application defines a mood as an item a user can post. A mood must contain a feeling and a date, and it also can optionally contain a photo, a message, a location, or a "social situation".
