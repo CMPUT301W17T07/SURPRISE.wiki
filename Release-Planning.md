@@ -61,7 +61,7 @@ Note: Plan to test out synching of information from offline to online during par
 
 ## Part 5 Completed
 
-| Use Case Name | Relevant User Interface Screens  | User Stories to Complete|
+| Use Case Name | Relevant User Interface Screens  | User Stories Completed|
 | :----|:----|:----|
 |7. Filter Mood History  | 13, 14  | 04.02.01, 05.04.01, 05.05.01, 05.06.01
 |8. Send a Follow Request | 15| 05.01.01
@@ -74,3 +74,5 @@ Note: Plan to test out synching of information from offline to online during par
 |16. CreateNearbyMoodMap   | 16, 17 | 06.04.01
 |17. Edit Profile  | 10 |  
 |Additional UI Screens and Features (i.e. follower screen, following screen, social situation etc.) | 11, 12 | 
+
+##### User Stories: 26/26 Completed for Project Part 4
