@@ -88,6 +88,11 @@ Structure of class is based on what we learned in theLonelyTwitter application f
  Author: google developer page
 
  Taken by: Qi Pang 2017/03/10
+12. Reference for our main menu bar used throughout the application
+ Link: http://stackoverflow.com/questions/36032177/android-new-bottom-navigation-bar
+ Author: jaydroider
+ 
+ Taken by: Nick Anic 2017/2/12
 # 
 
 
